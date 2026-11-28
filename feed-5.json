@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-28T14:59:04.517373+00:00",
+  "updated": "2026-11-28T23:18:41.754814+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "29eb33240b0fe5717515a5b0fa724d76dc4bcd82149007bd86c49e61ecc87c44",
+      "title": "Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth",
+      "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
+      "summary": "Ruby contains seven memory-safety flaws in its regular expression engine and its string case-conversion code. For five of them, its maintainers say, proof-of-concept exploits, or PoCs, have shown that crafted input can run code on the machine. \"We are aware of PoCs that prove some of them can be use",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-11-19T08:42:11+00:00"
+    },
+    {
+      "id": "3914c4d93285bf9341fb41eae6e914bfe6b9431ae6bf539dc3683f4716e4786f",
+      "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
+      "url": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
+      "summary": "Low-privilege database accounts that cannot read a single application table can still be used to run code on the database server itself, a researcher has shown, by reaching memory-corruption bugs in the engine code behind ordinary SQL. The exploits, published yesterday, are the researcher's proofs o",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-11-19T08:14:00+00:00"
+    },
     {
       "id": "dd71654a2f478334a00f723034869d525c8f294f52144f6d773788e3ec775e30",
       "title": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
@@ -436,24 +454,6 @@
       "source": "Bleeping Computer",
       "category": "threat",
       "date": "2026-11-17T16:00:00+00:00"
-    },
-    {
-      "id": "e5492f9867506c1763a92226a47c0040d7bbb2c6a01e7ebc7f704d255be77f82",
-      "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-      "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-      "summary": "Oracle is preparing to release security patches for 11 vulnerabilities in Java SE on Tuesday, November 17, 2026, all of which may be exploited remotely without authentication, as separate reports warn of a potentially critical remote code execution (RCE) flaw affecting OpenJDK. The 11 vulnerabilitie",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-17T15:17:36+00:00"
-    },
-    {
-      "id": "4f9516b8f5d72d7aacdd2019c89a70ba5b7d120f880fe9df41ffddb86f861d17",
-      "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-      "url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-      "summary": "Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram. \"Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers i",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-11-17T15:17:28+00:00"
     }
   ]
 }

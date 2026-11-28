@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-28T14:59:04.517373+00:00",
+  "updated": "2026-11-28T23:18:41.754814+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "ea51260c28d0da926a3694af5887d2123f839c35bba07d45a6bb2a76f88fb9f1",
+      "title": "Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university",
+      "url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
+      "summary": "A China-linked threat actor used the open source AI penetration testing tool Cairn to persistently attack two universities, and in one case, possibly discover a zero-day bug, researchers said.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-11-20T17:30:00+00:00"
+    },
+    {
+      "id": "0b4042589720c6043be8f15212c3ff02caceb4eb28c9f2695b0c55d4e8beacbc",
+      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+      "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 202",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-11-20T16:58:16+00:00"
+    },
     {
       "id": "1915a53049dd926cea48c31ebf13e3de58c3749130ac35118d6c0bfe4953ee56",
       "title": "WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign",
@@ -436,24 +454,6 @@
       "source": "Security Week",
       "category": "vulnerability",
       "date": "2026-11-19T09:10:58+00:00"
-    },
-    {
-      "id": "29eb33240b0fe5717515a5b0fa724d76dc4bcd82149007bd86c49e61ecc87c44",
-      "title": "Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth",
-      "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-      "summary": "Ruby contains seven memory-safety flaws in its regular expression engine and its string case-conversion code. For five of them, its maintainers say, proof-of-concept exploits, or PoCs, have shown that crafted input can run code on the machine. \"We are aware of PoCs that prove some of them can be use",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-19T08:42:11+00:00"
-    },
-    {
-      "id": "3914c4d93285bf9341fb41eae6e914bfe6b9431ae6bf539dc3683f4716e4786f",
-      "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-      "url": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-      "summary": "Low-privilege database accounts that cannot read a single application table can still be used to run code on the database server itself, a researcher has shown, by reaching memory-corruption bugs in the engine code behind ordinary SQL. The exploits, published yesterday, are the researcher's proofs o",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-19T08:14:00+00:00"
     }
   ]
 }
