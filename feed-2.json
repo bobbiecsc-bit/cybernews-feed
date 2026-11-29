@@ -1,10 +1,28 @@
 {
-  "updated": "2026-11-29T05:28:47.470276+00:00",
+  "updated": "2026-11-29T14:59:34.921842+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "a14e0b8f3e82a832af28a86c8201216333ba9954b622fdbf59132aa43cb8b2d2",
+      "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
+      "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
+      "summary": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-11-25T15:27:36+00:00"
+    },
+    {
+      "id": "918f8236c2b641c6e4b631334af1cae1cdf41cb7fa6064e3d23710b4f6579082",
+      "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
+      "summary": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-11-25T15:00:00+00:00"
+    },
     {
       "id": "886c0e25f5576f94b82e99b85927e477dc232c90f6cb5f9757e7db7e7ee2faf7",
       "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
@@ -433,24 +451,6 @@
       "title": "Danfoss AK-SM 8xxA Series",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulne",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "id": "3ed1970e74313c87defd62ab34be2d54a605b79fce8f5ba00395b92419fa40ae",
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "id": "165729c3cbfbb2e3eb18effe0ee38ddcb4750533a7997f54145c9c36d968882c",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp; CVE-2026-132165 Drupal Core Remote Code Execution Vulnerability&nbsp; CVE-202",
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-11-24T12:00:00+00:00"
