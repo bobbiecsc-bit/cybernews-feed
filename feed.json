@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-05T00:36:27.487371+00:00",
+  "updated": "2026-12-05T15:09:52.043628+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "id": "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-05T11:04:59+00:00"
+    },
+    {
+      "id": "7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-05T05:55:22+00:00"
+    },
+    {
+      "id": "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-05T05:51:09+00:00"
+    },
     {
       "id": "2fe91a352c37e6905e1cc88200373c77017eaaa3618ddadd2181947248c76548",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -418,42 +454,6 @@
       "source": "Security Week",
       "category": "malware",
       "date": "2026-12-03T12:01:49+00:00"
-    },
-    {
-      "id": "d76a77e192dd094aa8124656819bcac347eef1bee5e391d55714f7f4d9dcedc3",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses si",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "id": "ec420abb8ae0238d2c02d273a0aa2014792ec0964ea04a95d0cd611e29a0e423",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-12-03T11:33:14+00:00"
-    },
-    {
-      "id": "329a615e4c62e41befe37ed80b594fbd9a019a4d708e032c477209112486c8ff",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-03T10:54:19+00:00"
-    },
-    {
-      "id": "56f63d45e10ca98b79df925e7ee0f76840387e0402de8542a39dccd2c3a576e7",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-03T09:33:45+00:00"
     }
   ]
 }

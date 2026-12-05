@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-05T00:36:27.487371+00:00",
+  "updated": "2026-12-05T15:09:52.043628+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "d76a77e192dd094aa8124656819bcac347eef1bee5e391d55714f7f4d9dcedc3",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses si",
+      "source": "CISA Alerts",
+      "category": "vulnerability",
+      "date": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "ec420abb8ae0238d2c02d273a0aa2014792ec0964ea04a95d0cd611e29a0e423",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-03T11:33:14+00:00"
+    },
+    {
+      "id": "329a615e4c62e41befe37ed80b594fbd9a019a4d708e032c477209112486c8ff",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-03T10:54:19+00:00"
+    },
+    {
+      "id": "56f63d45e10ca98b79df925e7ee0f76840387e0402de8542a39dccd2c3a576e7",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-03T09:33:45+00:00"
+    },
     {
       "id": "1957f2d003881b6020adf4fcfeb68df91dec9d7f1a7994bbef4118af01c01b65",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
@@ -418,42 +454,6 @@
       "source": "Security Week",
       "category": "vulnerability",
       "date": "2026-12-01T10:59:57+00:00"
-    },
-    {
-      "id": "33ee4ab8eb0b1185a9b5a1760d5ad80ab74fd39defd1bda0ef196fb14843e0e4",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-01T10:47:28+00:00"
-    },
-    {
-      "id": "956b0d2e2aecd3cfdee6d75292986f4f2c42033db9f2ed808b9dc72354419bf8",
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they ",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-01T10:23:27+00:00"
-    },
-    {
-      "id": "db8ab48f347015cedf3448ce57adf8cac2a7cf0f212bb3b5ef34b45bf80ce8fd",
-      "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-      "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-01T10:10:00+00:00"
-    },
-    {
-      "id": "cab8c362c90d91f695a28c4a5e71f49f43d5de5e213b326c13987b521e8cb379",
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pro",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-01T09:37:01+00:00"
     }
   ]
 }

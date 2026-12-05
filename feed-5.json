@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-05T00:36:27.487371+00:00",
+  "updated": "2026-12-05T15:09:52.043628+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "2a09216dda16ef09f802a99ce414fbfeaf02677eac2448a3a5cbc66499f7a9bc",
+      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-11-25T10:10:20+00:00"
+    },
+    {
+      "id": "c4aa0fb847865c57486cfdbfb40b62249462350d3e91535e18faf738f1165a33",
+      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+      "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-11-25T09:06:59+00:00"
+    },
+    {
+      "id": "82036ae67fb3684a5f3821c383436994f6fe30a696addb259b7fdf767071b5ad",
+      "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+      "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+      "summary": "Attackers can exploit CVE-2026-131914 to achieve remote code execution via a single web request containing specially crafted data. The post Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-11-25T09:05:13+00:00"
+    },
+    {
+      "id": "29df4a0d48bee4cd9f8ae5da3515fbd25349d12949ff3bd3664f01b720afb339",
+      "title": "Microsoft confirms authentication issues after November updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
+      "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-11-25T09:02:57+00:00"
+    },
     {
       "id": "e36b7c85ba0054d4f48eb94fe8f3b5452045579a486111ff1c6f4fde68bbcf96",
       "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
@@ -418,42 +454,6 @@
       "source": "The Record",
       "category": "breach",
       "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "6bb330fd5434659f12b3ff94677e05a364ee4298e103d1066e73a57ca8826337",
-      "title": "LaLiga hacked: Spain’s top football league confirms theft of fans’ personal data",
-      "url": "https://therecord.media/laliga-hacked-spain-top-professional-league-confirms-cyber-incident",
-      "summary": "Spain’s professional soccer league LaLiga said Monday hackers stole personal information belonging to fans in a cyberattack affecting its digital services and those of several Spanish clubs.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "957088ac58c071d1f39795bc282ea04ef9204e0cc3d1c1ec86fdc7d8ea1e8ad4",
-      "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-      "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-      "summary": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-23T20:54:51+00:00"
-    },
-    {
-      "id": "351ef75337d427e12b86d7229281bcc14a3a8a69944a1391cb539c596c1f97ce",
-      "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-      "summary": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-11-23T19:42:20+00:00"
-    },
-    {
-      "id": "6a4ef98e17a46e46919c19b7c15c996560b875891adb87b8320b744b7589ea52",
-      "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-      "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-      "summary": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-23T18:38:40+00:00"
     }
   ]
 }
