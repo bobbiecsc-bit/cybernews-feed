@@ -1,10 +1,55 @@
 {
-  "updated": "2026-12-06T15:10:49.239773+00:00",
+  "updated": "2026-12-06T23:52:57.165548+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "b6c20562134a873436dd504b44e8bc435d1a7072e87b74654c293f08df0cda35",
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-01T13:27:50+00:00"
+    },
+    {
+      "id": "3529612f794a568d27b12cbb4b80bdcd8b9466f3f2e2d7b61d4f95ba1364ebc2",
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-01T13:17:08+00:00"
+    },
+    {
+      "id": "fed00cf74f222417d6e250bc0a21b0644707c5582e4bcc243eb4f624be1a6737",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-01T13:08:08+00:00"
+    },
+    {
+      "id": "b852217eb127e54270f6d2fe73d4604c2f678fb3e915579b7afd7d3fcdc3c48b",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-01T12:36:27+00:00"
+    },
+    {
+      "id": "e0b15f17e88bdd76e458cef56497ee187bc57bbf2d231f2530138e3267695e6c",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-12513",
+      "source": "CISA Alerts",
+      "category": "vulnerability",
+      "date": "2026-12-01T12:00:00+00:00"
+    },
     {
       "id": "97299bf61aee34e93334e2e124b5353af99b806ddcfa47ba7bb6d22e1d265fcf",
       "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
@@ -409,51 +454,6 @@
       "source": "Bleeping Computer",
       "category": "breach",
       "date": "2026-11-29T14:20:29+00:00"
-    },
-    {
-      "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-29T08:30:58+00:00"
-    },
-    {
-      "id": "0682af214998d4165c4dc3cad7dc588f48fe3e1094950bfa13a6f4ad30c45d5b",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-28T17:45:59+00:00"
-    },
-    {
-      "id": "f8b6c594d05d410830ab91be48dadcdfe1018f37952e39c62e86c16bbec4e3f0",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-11-28T15:32:49+00:00"
-    },
-    {
-      "id": "98be6a877e81694765a1c6c3c55fc93493eb2c1034fc174acba8ee529aa9ec94",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-11-28T08:08:11+00:00"
-    },
-    {
-      "id": "dfa374b101675a2c73711b49319bb68288c5a2546cb9d48af21f1cecdbdfc894",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-11-27T19:26:04+00:00"
     }
   ]
 }

@@ -1,10 +1,55 @@
 {
-  "updated": "2026-12-06T15:10:49.239773+00:00",
+  "updated": "2026-12-06T23:52:57.165548+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "918f8236c2b641c6e4b631334af1cae1cdf41cb7fa6064e3d23710b4f6579082",
+      "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
+      "summary": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-11-25T15:00:00+00:00"
+    },
+    {
+      "id": "886c0e25f5576f94b82e99b85927e477dc232c90f6cb5f9757e7db7e7ee2faf7",
+      "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
+      "url": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
+      "summary": "An account tied to ShinyHunters announced the group’s return, as Okta spots possible links between Inception and ShinyHunters hackers. The post ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-11-25T14:15:25+00:00"
+    },
+    {
+      "id": "15e81cbc69b828f1e89b6c24b73edbd1684efc9b7fa8e6479b27f95ae920074f",
+      "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
+      "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
+      "summary": "France’s national cybersecurity agency is investigating a suspected ransomware attack that impaired the computer systems of the University Hospital of Guadeloupe, forcing doctors to postpone surgeries, suspend some cancer treatments and revert to pen and paper.",
+      "source": "The Record",
+      "category": "malware",
+      "date": "2026-11-25T13:30:00+00:00"
+    },
+    {
+      "id": "27873297949c895bf89f668a64fdd7de7399eee262e09b5b63ea44c5ebded3af",
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enabl",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-11-25T12:48:54+00:00"
+    },
+    {
+      "id": "8d2c626d5bd1a3bf55945c1ed7c2dd526f35498cd12f4a471b5f99ec4839bcc9",
+      "title": "Tracking Incidents of Hacking Using AI Tools",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
+      "source": "Schneier on Security",
+      "category": "breach",
+      "date": "2026-11-25T12:07:21+00:00"
+    },
     {
       "id": "c0fdeca5bfd2c130fa490b12ed5ad48194c35a02aa1fd1299548b821b901d1ef",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -409,51 +454,6 @@
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "id": "165729c3cbfbb2e3eb18effe0ee38ddcb4750533a7997f54145c9c36d968882c",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp; CVE-2026-132165 Drupal Core Remote Code Execution Vulnerability&nbsp; CVE-202",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "id": "db7975af80ee66d0e4c4351148f9798253275a47fe7befff39f54007cf256c22",
-      "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-      "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
-      "summary": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-24T11:50:21+00:00"
-    },
-    {
-      "id": "47c6e40ac66c9d3b81c5f40c195b2b4419709a2d0249484182b879258a330a6a",
-      "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-      "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-      "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi. \"An unknown actor has been actively looki",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-24T10:44:49+00:00"
-    },
-    {
-      "id": "0039fd31022b3a2c9f15a9474edc0422acaa490e02ed6425873ec426917252ab",
-      "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-      "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-      "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-11-24T10:44:44+00:00"
-    },
-    {
-      "id": "63045753ac0089989528c35e616b117b3f8a70dc183acfdedf3e9f4adfb4be41",
-      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-      "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed. The company disclosed th",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-24T08:34:20+00:00"
     }
   ]
 }
