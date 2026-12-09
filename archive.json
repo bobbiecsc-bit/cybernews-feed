@@ -1,7 +1,259 @@
 {
-  "updated": "2026-12-09T03:10:17.268680+00:00",
+  "updated": "2026-12-09T19:54:50.473487+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "73fb1886a0be06beda5f23bc95725b99c3708e1d357348109bd38b81c1661a18",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
+      "source": "SANS ISC",
+      "category": "vulnerability",
+      "date": "2026-12-09T18:20:17+00:00"
+    },
+    {
+      "id": "f012440ab6131411a02e3b1a95d1977af58249815cf1e933e4e05993bf9a73ff",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
+      "source": "SANS ISC",
+      "category": "threat",
+      "date": "2026-12-09T18:12:08+00:00"
+    },
+    {
+      "id": "de2d04697837d65c78beb2a63e9383b3c417953abf3802fa1a0825e118296b35",
+      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-09T17:30:00+00:00"
+    },
+    {
+      "id": "be42a82a217addd4a94f90ec3268a65302bf4964fd0267408b94f87db91184a6",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-09T17:28:54+00:00"
+    },
+    {
+      "id": "c9e11de9164cd187d3cacb8dff6ef9597c5391d42682c95d937c41c9179076dc",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-09T15:52:58+00:00"
+    },
+    {
+      "id": "b49bbd8aa9d894a20b654d877f47e245be726f1ca9aa85cc84879f044b25af85",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-09T15:01:11+00:00"
+    },
+    {
+      "id": "180c455b0154719c0f3fe22422fca3178bbb0b180a4d1641c025ebf7ad32cc0e",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T14:54:01+00:00"
+    },
+    {
+      "id": "6796bc275394c3357d7980cff01c35bffa7a9d65f6683aec72c6af2c170f108e",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-09T14:27:04+00:00"
+    },
+    {
+      "id": "2f203a3eca6812756f18d78f551845320af217c747769557d63cd2368efc8b83",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-09T14:23:45+00:00"
+    },
+    {
+      "id": "b3099ce5ce0aff1c56ac59af6c59de4202862bf670e5b44e1d7be022c0947104",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-09T13:59:31+00:00"
+    },
+    {
+      "id": "6ca7b4c1f116a83e00321fa89823935f8563d946c29197443cfbac34488ad067",
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-09T13:45:00+00:00"
+    },
+    {
+      "id": "3647871ee242ce3964fa43e6c81934c58d00c9f9ab0ec108af9e74f3072c7209",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-09T13:39:14+00:00"
+    },
+    {
+      "id": "0a78c5030344a0344f45d89ba48de42f4c744d72589e83efa7ebb58aadb4a434",
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-09T13:00:00+00:00"
+    },
+    {
+      "id": "e0e092095812203ba2ff38ae4cef5e661752e94f0f03b254b282e8c2c64f38de",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T12:40:00+00:00"
+    },
+    {
+      "id": "1ab1508bd72f30768a5c28c0a2483162285b36ef7561210f7612c08e147966a9",
+      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-09T11:41:47+00:00"
+    },
+    {
+      "id": "c449d995c449fd120e4289b37a3971b488520fc0c4e75cd05c48838219644524",
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-09T11:30:21+00:00"
+    },
+    {
+      "id": "bfb90c4e807ad617f3d6e3991395acbda02fa10fdd333af9306f1b2a20e9fd4f",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T11:30:00+00:00"
+    },
+    {
+      "id": "39733d752a9cdc230f0370336a5c87ed06deb584fd4d18082b67d4940fff2e42",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T11:26:24+00:00"
+    },
+    {
+      "id": "73e283f9ebc992674afa9769d0fcdf9f277146c945336056b19881effe01e66d",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugi",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-09T11:07:42+00:00"
+    },
+    {
+      "id": "e8f6b91cd57740793c5e81580729f7cb0e271685e6bf5581425ecf14a99c9eb3",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "id": "297312d2eeba998cd8246c9357f4850cdb361d20c2383e279c2db15573329823",
+      "title": "Cyberattacks Hit Several Munich Re Group Companies",
+      "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+      "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-09T10:54:02+00:00"
+    },
+    {
+      "id": "ce10220cd058e4ae3e87a31f20fd53351b7453f17c47e326710b72e1e40edb4e",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-09T10:50:25+00:00"
+    },
+    {
+      "id": "ad9199cb8584362c0af0d83301169ccb9c789c57dc9e7d3bc56fbe65dadf4f08",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote acce",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-09T09:00:37+00:00"
+    },
+    {
+      "id": "3afb3ea310795702858865840b0eb1b35d2db4139920a30cf482485956c16c8f",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, a",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T07:04:21+00:00"
+    },
+    {
+      "id": "26a85b116311b546906e7ba7b74b64e3b4cc42db485eef273989681983b06ddd",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T06:42:54+00:00"
+    },
+    {
+      "id": "698cf4be909cc6dc39f2f10efe0ba2f86154f8ec1433dd6901d4d3ad40ac3f8d",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T06:22:36+00:00"
+    },
+    {
+      "id": "336e0ce7e8e4586e75a28d9a67e2f4ebc62d016f4997306ed15905c04280da5c",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) serv",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T06:22:09+00:00"
+    },
+    {
+      "id": "c9cc78adb520ae5f8589de6f616739bb2948f6945eeb848093869edd7b919274",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-09T04:52:38+00:00"
+    },
     {
       "id": "33f6785d4735a95c47ae74be9375fe3844fc73f41d70790536b5abc23e280175",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -10,6 +262,15 @@
       "source": "Krebs on Security",
       "category": "vulnerability",
       "date": "2026-12-09T00:42:14+00:00"
+    },
+    {
+      "id": "c2a5da038177df1c0740d5160623994cb9af7b9e59ec77625324590ed5c2d341",
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "url": "https://therecord.media/uk-national-cyber-action-plan",
+      "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-09T00:00:00+00:00"
     },
     {
       "id": "f74b2f751269db8a3c59ecf0391f308beea12c5b53a0a6a03aad690866dbcf0f",
@@ -1990,267 +2251,6 @@
       "source": "The Hacker News",
       "category": "malware",
       "date": "2026-11-30T08:51:11+00:00"
-    },
-    {
-      "id": "af8aa1b4c641c4f8a305d5ba6289b00081aca85fd94d8215b37507d20672ca12",
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-11-30T08:22:53+00:00"
-    },
-    {
-      "id": "bb42441983ef00012fe2051ef587ec12871eba2a9a22880f6eba8693b1db05e1",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-30T05:46:07+00:00"
-    },
-    {
-      "id": "cdf628ffcec0124cd3e660cd9e120a002848e6c8556a40b4ae370166df24ba54",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-29T15:16:42+00:00"
-    },
-    {
-      "id": "f5da9e15c2fe7add162c6f5661c96c9edf7fc697efd1e5579f88cdf62b76baf4",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-29T14:20:29+00:00"
-    },
-    {
-      "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-29T08:30:58+00:00"
-    },
-    {
-      "id": "0682af214998d4165c4dc3cad7dc588f48fe3e1094950bfa13a6f4ad30c45d5b",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-28T17:45:59+00:00"
-    },
-    {
-      "id": "f8b6c594d05d410830ab91be48dadcdfe1018f37952e39c62e86c16bbec4e3f0",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-11-28T15:32:49+00:00"
-    },
-    {
-      "id": "98be6a877e81694765a1c6c3c55fc93493eb2c1034fc174acba8ee529aa9ec94",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-11-28T08:08:11+00:00"
-    },
-    {
-      "id": "dfa374b101675a2c73711b49319bb68288c5a2546cb9d48af21f1cecdbdfc894",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-11-27T19:26:04+00:00"
-    },
-    {
-      "id": "0d3b0b5ebdba7f87505e197b86938d2b3f954b0a4636a3cd3a5e1e852fdcf80a",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-27T18:57:42+00:00"
-    },
-    {
-      "id": "9064d3864e250d5015b79ab019a49dc2ef4503f6d4b69ae59f7355312f11a36c",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-11-27T17:06:13+00:00"
-    },
-    {
-      "id": "a061202fd8df49d87211a1c596fa9f8f4dd6f055906dcfc5c058fa876aaaf94f",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-11-27T16:36:11+00:00"
-    },
-    {
-      "id": "0b5d82f7ad3e712fc950e7e6484a3796bda04c1dc7166d3bd07f9ab8e39980f7",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-27T15:09:40+00:00"
-    },
-    {
-      "id": "24b01fe057d66b2638e58383297601ac7190c7a4fbb45a2cd63f72be3d4acd3b",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-11-27T14:22:06+00:00"
-    },
-    {
-      "id": "a76e3558432da8a0cd467adc0b2ba28f76fe2308968bfa50bfc2c6822d50d8ab",
-      "title": "Japan’s education ministry discloses breach of government procurement system",
-      "url": "https://therecord.media/japan-education-ministry-cyberattack",
-      "summary": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-11-27T14:15:00+00:00"
-    },
-    {
-      "id": "13703c88841dcbc0e99a49ade29df335eeba16a33eaeac8cfce5dc07a6ca6423",
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-      "url": "https://therecord.media/sap-germany-cyberattack-github",
-      "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-11-27T13:15:00+00:00"
-    },
-    {
-      "id": "a939823268298b2351a68df64d032318dd57cc22c4427a9b72b9badea2574d8a",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp; CVE-2026-136716 Drupal Core",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-11-27T12:00:00+00:00"
-    },
-    {
-      "id": "c60eeeaa334b435fe2df496ffce78876d8c3bf149035e885dc199506a17bc665",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.code",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-11-27T11:49:34+00:00"
-    },
-    {
-      "id": "9b89881540e0cac7df46a086615a24afc0ef35c374ed263904f6a0b5d40d7569",
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-27T11:00:00+00:00"
-    },
-    {
-      "id": "982bfc2fadcbc6850a49288f7e669bfcda31800ce391cad504fe622040359e22",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone ",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-11-27T10:32:18+00:00"
-    },
-    {
-      "id": "319bafb516c229f73fd2ee2cec5e6f6f8c6d61af6433962c74a9ec803959842c",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-11-27T10:10:15+00:00"
-    },
-    {
-      "id": "73f2ff30155be912750c2dde9dd4fef445e3334d205c469f37a9ceee72beda89",
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-27T09:30:54+00:00"
-    },
-    {
-      "id": "d8fcf47e119ce6e7da51fb26d801cff8ad3d109370bd4bb6db7c1daad4173f4d",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs direct",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-11-27T09:29:30+00:00"
-    },
-    {
-      "id": "0f84e2352a98ac6f9e7a424290aed10f5f9857d9208a0d6e62e94d9239125c0b",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-11-27T08:06:58+00:00"
-    },
-    {
-      "id": "fb1f1662f6eb09c6bff7a1e9c62a18d93da620947d84ef24e016986178d7ef7a",
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-27T07:44:49+00:00"
-    },
-    {
-      "id": "491e8129162380ab76877a254b34b169059a16e2bff62ec9ad0217f07ccc173c",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-11-27T07:36:14+00:00"
-    },
-    {
-      "id": "979e934b372966d4ae8bd13b83934ebfa15dd60c0802be66ff4ed9eedea45b14",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, w",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-11-27T06:04:20+00:00"
-    },
-    {
-      "id": "27f1645ed04a4e7e9931ae5a0f86eafec12f065f534add389908bc165f68c607",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I fo",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-11-27T05:48:20+00:00"
-    },
-    {
-      "id": "b4edcd154cf40d6df997cb74305c9672baffce4c4a469708b6dde7b87f9e203c",
-      "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-11-27T00:00:00+00:00"
     }
   ]
 }
