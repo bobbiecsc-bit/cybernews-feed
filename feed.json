@@ -1,10 +1,82 @@
 {
-  "updated": "2026-12-12T05:01:35.407559+00:00",
+  "updated": "2026-12-12T21:30:21.079670+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "5c6824066ad9658c236c64c31692faa391bca1622b80ba022ba611448311fada",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-12T17:50:56+00:00"
+    },
+    {
+      "id": "ae974a2158d68d1270d254452e49d3a3c996eb818bb5aa063ad8fd1406503ed9",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-12T15:16:54+00:00"
+    },
+    {
+      "id": "15777dabaecf73c1b0c898bac9704b7a44567670d298f6f46e1bd905803ccaa1",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-12T14:10:19+00:00"
+    },
+    {
+      "id": "33205b2c90ccf9f73569564cf2216b77bbf6b618c6c204eaebb5c2a5e66be5f2",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the de",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-12T11:48:35+00:00"
+    },
+    {
+      "id": "4e897eff3b0ce097e305dcd1682f7c34f49910d1bbd12d9524f1dc5864e09770",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported una",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-12T10:53:27+00:00"
+    },
+    {
+      "id": "483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-12T10:10:06+00:00"
+    },
+    {
+      "id": "b2163ab954fde519b18f27797bfa2fd97d7accf147f53cd597d4170450e07a59",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-12T10:06:50+00:00"
+    },
+    {
+      "id": "1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's beha",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-12T09:44:28+00:00"
+    },
     {
       "id": "c5bbfe2ac31776aab85e6a334601d0894ef65a9daf582050e73eb2e5a28442f0",
       "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
@@ -382,78 +454,6 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-10T18:18:28+00:00"
-    },
-    {
-      "id": "308be684dd6a1e69ba873895420bfcd720e4fbdcc207c84eb82c3f3d83e212d1",
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are alre",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-10T18:07:02+00:00"
-    },
-    {
-      "id": "7947fd21641ad5747e3d95dd9a5c05c557b3d118a04665c515c73928ef6efae6",
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-10T17:43:18+00:00"
-    },
-    {
-      "id": "5a6cbae676f306614d9023facc6af47125b643c489a93716e819c2500168bd18",
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-10T17:28:06+00:00"
-    },
-    {
-      "id": "2ae754d780f21b5551cbd9495f4111146d0c64c7dabf1d2f9a6b972321437125",
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-10T17:14:11+00:00"
-    },
-    {
-      "id": "8fa6a0a9720d425c383f51dac9215904fa1f808b5fba55358cc7a918c9071783",
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-10T17:09:00+00:00"
-    },
-    {
-      "id": "6c191db69bb73537d7d6294eb10153d0e760ac4b6ecc451202799ff03c8512f2",
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for b",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-10T16:23:21+00:00"
-    },
-    {
-      "id": "078e9d230765491872a3473fb653cffed88c7b0d20ca12ac81f1ef584c7fb0f4",
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-      "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-10T15:31:31+00:00"
-    },
-    {
-      "id": "16fbe14e8325db2a17b24d25812a16702938a19335c5638055b06b8ec07b9626",
-      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-      "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-10T14:28:05+00:00"
     }
   ]
 }

@@ -1,10 +1,82 @@
 {
-  "updated": "2026-12-12T05:01:35.407559+00:00",
+  "updated": "2026-12-12T21:30:21.079670+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-08T11:20:18+00:00"
+    },
+    {
+      "id": "3909ab152f48eaa91a65e81ac314bdad1a523bba6a7f96546dc67b9fb3fcf9b4",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-08T10:50:20+00:00"
+    },
+    {
+      "id": "7fdfd15714b3131790e38c457e47381965a323fd12c855f3a9df670137c1d6ce",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-08T10:49:13+00:00"
+    },
+    {
+      "id": "fd124ae59830e79f161880dd91dc4b0e391e4782856adf48ed15e69284c92b34",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-08T10:40:24+00:00"
+    },
+    {
+      "id": "b4fbb2344a3a5b87e11bb8d2e7dea7bd6bc7c2fc36128aba4b7fc2a4a823300a",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-08T10:30:19+00:00"
+    },
+    {
+      "id": "21a118af5a7fd0cba25f815a20ef197980e7717b964f7a9db13d48c93bdbeecb",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-08T09:57:06+00:00"
+    },
+    {
+      "id": "8ae9ca95953a109b8bf7aeff4928d06f68ff39202b9ea11ec41c6d9f865a74ab",
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+      "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-08T08:57:35+00:00"
+    },
+    {
+      "id": "70d03caf778b3247f1556315aff672406cb7e4075d3f062fdc66619fa731f510",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-08T08:48:17+00:00"
+    },
     {
       "id": "e8500bfc9d110e587e7d5c8e2649b6ee9edec32f1cc9bdc5b2bd177778f2f235",
       "title": "Woolworths shuts down website, online shopping after new breach",
@@ -382,78 +454,6 @@
       "source": "Bleeping Computer",
       "category": "breach",
       "date": "2026-12-05T15:05:15+00:00"
-    },
-    {
-      "id": "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-05T11:16:48+00:00"
-    },
-    {
-      "id": "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-05T11:04:59+00:00"
-    },
-    {
-      "id": "7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-05T05:55:22+00:00"
-    },
-    {
-      "id": "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-05T05:51:09+00:00"
-    },
-    {
-      "id": "2fe91a352c37e6905e1cc88200373c77017eaaa3618ddadd2181947248c76548",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-04T21:56:42+00:00"
-    },
-    {
-      "id": "759baee8b3a13bdf6832231750fe8363e1316a7597077d061dd8eea7ae81a66c",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-04T19:18:19+00:00"
-    },
-    {
-      "id": "d896f99dd4cbb0db38706fba881e75ce52103181ba4972c3c6aeb59be457dc7d",
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33576",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications d",
-      "source": "SANS ISC",
-      "category": "vulnerability",
-      "date": "2026-12-04T17:26:31+00:00"
-    },
-    {
-      "id": "aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technic",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-04T16:16:11+00:00"
     }
   ]
 }
