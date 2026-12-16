@@ -1,7 +1,259 @@
 {
-  "updated": "2026-12-16T01:52:14.208271+00:00",
+  "updated": "2026-12-16T16:39:40.661612+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "3e6b682001d0a82b979496807c4516afc540db0d8d2c8a40c0f7d4d44258236b",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T15:28:51+00:00"
+    },
+    {
+      "id": "2d18873c0a8c1d40c6cdd42829a63a0b6a0c9007f47c9c4521c97ce4f7530539",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in Octob",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-16T15:16:11+00:00"
+    },
+    {
+      "id": "49e7d9c0e64f60afc6b9f699a3e42a1885576ab686394a6c877292ea9ba788b9",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T15:00:10+00:00"
+    },
+    {
+      "id": "ceed1e59aaf75682e62042dd013a1ebb8f928472f3d726f7e3b7a5b0b27c4976",
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+      "url": "https://therecord.media/czech-republic-cyberattack-babis",
+      "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-16T14:45:00+00:00"
+    },
+    {
+      "id": "8d4960a1058a0575a851c68d17d615fae0f86327658fb7dcecbc8bbbdc459e4e",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-16T14:22:28+00:00"
+    },
+    {
+      "id": "84c7488b5c0d9c7b5846fd3659b4f9bef44b3c3adaeb068d45f8d4235caea25e",
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "id": "7756185d9725cd3c40ff638e4d4ad5bba8c85194f8810a5f07d71dce912a5089",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-16T13:05:45+00:00"
+    },
+    {
+      "id": "85b9e5dcfc856a95e9b9483b76cba3cd1988cbf31af93913990c08311f9f7dc1",
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-16T13:01:09+00:00"
+    },
+    {
+      "id": "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whe",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-16T12:54:08+00:00"
+    },
+    {
+      "id": "7703f70ee99153da527df1c38277e216a04c9e97412d5cbed42202b07cc887fb",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-16T12:30:20+00:00"
+    },
+    {
+      "id": "cc21086241b1554201608b652ab311676000de0512f7290e6a194189a387b508",
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "summary": "In 2021 I first wrote about AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but rea",
+      "source": "Schneier on Security",
+      "category": "breach",
+      "date": "2026-12-16T12:02:57+00:00"
+    },
+    {
+      "id": "2919cdc9bba80b24282239d9cd2713646ae8be8df3123afa6a126a0e3a4cf255",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-16T11:31:30+00:00"
+    },
+    {
+      "id": "060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 bef",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T11:24:34+00:00"
+    },
+    {
+      "id": "c27df993569ae216bdebf4325db116996d66453374f086eea8bcf90b2e35a5cd",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-16T11:18:31+00:00"
+    },
+    {
+      "id": "40836d0b86d79131172e0be7ad72329c1d0f139a02f196687f9b640c9d8c5a7d",
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-16T11:08:31+00:00"
+    },
+    {
+      "id": "3c72fbbc6ebb786e257727a058ab1769daa4b6a0cdcdd4c0c15c99f4208f378c",
+      "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+      "url": "https://therecord.media/nemesiis-autohunt",
+      "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T11:02:00+00:00"
+    },
+    {
+      "id": "609105b068089f967c7b7b030ec28d9d41bdeddad2e1183e4c9dbaa9ca7d2868",
+      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+      "url": "https://therecord.media/trend-micro-nemesiis-breach",
+      "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T10:32:00+00:00"
+    },
+    {
+      "id": "f6332e48a957833fcd09f88e2d304ee882636fb3826f091334f005e1f3f5a19d",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T10:24:02+00:00"
+    },
+    {
+      "id": "d151caade2fef17ad637f0e06f2ee3504730744e6c5a24f133b061c9d02dd9f0",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-16T09:34:00+00:00"
+    },
+    {
+      "id": "d9320b9b5204e1229b2d81cbc489d1891a60a83c8d8578e4992824ecb4c6826e",
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-16T09:30:43+00:00"
+    },
+    {
+      "id": "acb43ccfffaa77ffee401609de123456f9731575bedeba02e1e8ac2a448b890e",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T08:29:14+00:00"
+    },
+    {
+      "id": "71b42a82d31db3536f10fcdaace2f0cced53b3b0cae3811a1269422bedd17d11",
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-16T08:18:44+00:00"
+    },
+    {
+      "id": "2b42c6c24332b6bf93936cf9395b98329426cda8fe56ab47af73b9909299fe14",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-16T07:19:18+00:00"
+    },
+    {
+      "id": "a2a123c48734bd400dfefec930629dd936dbe2ead5d8667e97a92207dbf5ae7a",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli ",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-16T07:14:09+00:00"
+    },
+    {
+      "id": "be2c7fd9c62ae12dc5cbafe24e885e4b3d73e3b7147d891b363ac0a656b7b99a",
+      "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+      "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T07:00:00+00:00"
+    },
+    {
+      "id": "c4289faf79d0891595cfa810b7ba0fc43917ba4470b65aff383622ad2e98484a",
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Ora",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T06:26:32+00:00"
+    },
+    {
+      "id": "60487b18e11911780741e89bcf44b5e66b7a6aea70e14b4851a5eb49dde49c3d",
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-202",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T05:46:48+00:00"
+    },
+    {
+      "id": "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
+      "source": "Krebs on Security",
+      "category": "breach",
+      "date": "2026-12-16T03:00:29+00:00"
+    },
     {
       "id": "1eb1a0c9f2bbd2e9a92d53dc9a7e5dd879c8a045a03b5f921316b2f9d2ce840f",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -33,6 +285,15 @@
       "id": "ea1a1277ecd142b81272a6b32c67daabf992c4bacaebb8d6059dd8c24de5b542",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-15T16:18:25+00:00"
+    },
+    {
+      "id": "0200a934a9174ce3cafe920f089618222d28a9c5c4869e5b7dd7c30ab12ef696",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
       "source": "Bleeping Computer",
       "category": "threat",
@@ -436,7 +697,7 @@
     },
     {
       "id": "03ade0e1c4da372ee221040f56166e37199836bcc7df04154f5c00bb2b0c652e",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
       "source": "The Hacker News",
@@ -1990,267 +2251,6 @@
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-08T08:48:17+00:00"
-    },
-    {
-      "id": "e8500bfc9d110e587e7d5c8e2649b6ee9edec32f1cc9bdc5b2bd177778f2f235",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-08T08:38:40+00:00"
-    },
-    {
-      "id": "b53db712d0ded94361b26a00ff7a149ee4e04621c419d843fbaae0bb0d24b908",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-08T07:36:09+00:00"
-    },
-    {
-      "id": "cfb9986f3870a09678b7ff64c92bc3d153cc9e040c2d3bf3556d98783d05928b",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has be",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-08T06:10:57+00:00"
-    },
-    {
-      "id": "4ce45e8eb6bdb33e11574ce53fd1986d9b6284926e3f9de239935ebe1f16c139",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-12-07T22:32:02+00:00"
-    },
-    {
-      "id": "20d60771357a1ad27d88fa77119dc7d15499d11882374283cbbb2ad852a538d9",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-07T22:15:18+00:00"
-    },
-    {
-      "id": "cb0155aefa4ac046e99da65b4da5f56dc1a4952afa3b428de817885e52d3e938",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-07T20:30:40+00:00"
-    },
-    {
-      "id": "5f020e52b9dbd762ee58da7dba95d0949c97beb97b770224d7e27f0fe122f1c3",
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33582",
-      "summary": "If you&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every st",
-      "source": "SANS ISC",
-      "category": "threat",
-      "date": "2026-12-07T20:05:35+00:00"
-    },
-    {
-      "id": "25b12c711f53d1ec38386af4e87689a597378f52dd76b29b0046bce250221131",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-07T18:25:28+00:00"
-    },
-    {
-      "id": "c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-07T17:50:04+00:00"
-    },
-    {
-      "id": "75bb98afc2d2c0c10f8c4197eb2ca0003b2427ae7a8a971722dba8cccf5435c7",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-07T16:22:00+00:00"
-    },
-    {
-      "id": "940dbabdc7e32f79e8401170efca59cea046ce4cdd0775f71968642e36f0294b",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying atten",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-07T16:12:42+00:00"
-    },
-    {
-      "id": "26976d8653f2131f4e7264734c1f06950b20a5e45836cf7e766e98ea586f8ddf",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-07T15:00:10+00:00"
-    },
-    {
-      "id": "ba472f60314b6bc5cecf7179a1080932b746773d5e3e82aa91bac00e11d84508",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-07T14:51:42+00:00"
-    },
-    {
-      "id": "4e49900a328429828f2801d06c0add0004fa818c6d71c80a309d4c514eb66e7e",
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-07T14:32:00+00:00"
-    },
-    {
-      "id": "5f3a79a9483b4e39487718ed14577b947cfb06026eb53ffd91c29c61a197f71d",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts th",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-07T13:44:30+00:00"
-    },
-    {
-      "id": "8467936eb776ceaafb936146921d25d67b8384e4a3fe4b362da17ae77fcb8441",
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-07T13:00:00+00:00"
-    },
-    {
-      "id": "38986ea40c4c163b87067d0111051f273bd0396b0fb8ac683db35bf32c93cba8",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Succe",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-07T12:56:26+00:00"
-    },
-    {
-      "id": "def062cb384af9642eceaccd15427da1cf3bf2b64d5fc0a5f0c76b205644e191",
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-07T12:49:10+00:00"
-    },
-    {
-      "id": "7902961a7a9a25565cec28e1a810d882403287bd4d393375110c73e900921ed0",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-07T12:21:42+00:00"
-    },
-    {
-      "id": "9e0c106a4455586b4c0896656b19f0b4c885390062e24dd1043b37b3a070ddcb",
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "summary": "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month",
-      "source": "Schneier on Security",
-      "category": "breach",
-      "date": "2026-12-07T12:03:20+00:00"
-    },
-    {
-      "id": "2e49e52c013f8c94ca1cece95fa2ba985e8e1c334eb629fef65370299dbd7009",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-07T12:00:38+00:00"
-    },
-    {
-      "id": "0e3642a4ec95bde4f42a1c3160a728bd85049f18ebfa9b50c2dfba94ff5f6228",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerabil",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-07T12:00:00+00:00"
-    },
-    {
-      "id": "422d5eee7de2ad277f22fc1809a227bbbc7f4d1195ee5bdc9b18f0e88071829d",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for yea",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-07T11:39:40+00:00"
-    },
-    {
-      "id": "b8d919b7dd6471d619c6bb26c91c37b4b65d4248bd9bfded8e7789e860ade735",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-07T11:18:27+00:00"
-    },
-    {
-      "id": "d1a525b5d1487ea7220414a3b201bf842da8f801704295c40fe99f1fa36d7f1d",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-07T11:03:36+00:00"
-    },
-    {
-      "id": "e850cf180f7a05234fe5a9000a045221b9007c9e95c9e1f5d42414196a774959",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-07T10:49:47+00:00"
-    },
-    {
-      "id": "eeb525dca83de0022056e5ce0bee346231f1d2229cf330b6132ebff3571a4507",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-07T09:35:00+00:00"
-    },
-    {
-      "id": "ec032da732ad5af8161511c557d33ac63622ca1439827e23f91e5b0a4c652366",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-07T09:34:17+00:00"
-    },
-    {
-      "id": "948a6179fce41629d0caf4c0a9d77fb138cdcf35d5ce0dcddeb98307907c8c68",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-07T08:30:41+00:00"
     }
   ]
 }
