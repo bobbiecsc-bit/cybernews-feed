@@ -1,7 +1,124 @@
 {
-  "updated": "2026-12-16T16:39:40.661612+00:00",
+  "updated": "2026-12-16T23:43:51.864659+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "a054b7191c8600683eac88ee282a0bb098242cbef80e3b49f11e29c6d6e18cdf",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-16T22:32:21+00:00"
+    },
+    {
+      "id": "1e64354fdf3d7ace9931077291fccdf7672acfa2b9bf02cab1f047f97d160a26",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-16T21:37:40+00:00"
+    },
+    {
+      "id": "688d050c9b7d7e9c51c3c644f2a722841fbccfea16fc3789907d3d6ed0765d2d",
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T20:52:00+00:00"
+    },
+    {
+      "id": "76a7bbcd8c797bd37b9feb57985f576d57473396f9d95586d4e7e4f329c2cbb6",
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-16T20:43:00+00:00"
+    },
+    {
+      "id": "f01c21f5df2ef6042c262912ccc8b9c970ab5b172f79e153562a565f642fcab9",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T20:42:34+00:00"
+    },
+    {
+      "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T19:26:51+00:00"
+    },
+    {
+      "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T19:04:36+00:00"
+    },
+    {
+      "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T18:49:03+00:00"
+    },
+    {
+      "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T18:15:05+00:00"
+    },
+    {
+      "id": "a0b424260c08aea0cc215ad6ed9886306bd2dced5c653e4002716742f4cdf900",
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-16T17:24:00+00:00"
+    },
+    {
+      "id": "a55e01e3a2a41ea8a86e6d4dea3b834bdb703c208eaa26275333b0f046ff60ba",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, o",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-16T17:00:55+00:00"
+    },
+    {
+      "id": "af2ba41796a2337980b53ee640b6c4b80c0927a1b20534fb95c2400d2e3d1e96",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-16T16:56:17+00:00"
+    },
+    {
+      "id": "cac03681124e0dfcebffe16cfcc725bc0f11ce3385487c7d1fd270ebed6d50e8",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-16T16:46:07+00:00"
+    },
     {
       "id": "3e6b682001d0a82b979496807c4516afc540db0d8d2c8a40c0f7d4d44258236b",
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -78,7 +195,7 @@
       "id": "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whe",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key us",
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-16T12:54:08+00:00"
@@ -100,6 +217,15 @@
       "source": "Schneier on Security",
       "category": "breach",
       "date": "2026-12-16T12:02:57+00:00"
+    },
+    {
+      "id": "5d490b5b0726077fa822eca49521dd1f760bcd87be6023273c1c00d635569730",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp; CVE-2022-3",
+      "source": "CISA Alerts",
+      "category": "vulnerability",
+      "date": "2026-12-16T12:00:00+00:00"
     },
     {
       "id": "2919cdc9bba80b24282239d9cd2713646ae8be8df3123afa6a126a0e3a4cf255",
@@ -2125,132 +2251,6 @@
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "5ea1c4d2f6bbe9c0b5e44a4a4851a94ccb09944a0db1d72d91ca9c01dd63a9cd",
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "a7b11cc482d5eed3d2d28e2054a21b5841af95cbf77e8440686dfe921c024e92",
-      "title": "Siemens Mendix Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "30859d0c96536c9ae050dacad902addd29631acce7a7e131c294493714b6ba86",
-      "title": "Siemens Industrial Edge",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Th",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "953fe0aed37d7a9a985df24f9b1c163bb0c61cc5762d867260c5c20414554069",
-      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-      "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-      "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "b0cc228482dbf0935c83fd1084fabbfd5272dccf695cc9ecdc5899f44f3aeb8c",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-08T11:39:46+00:00"
-    },
-    {
-      "id": "c37e32ce8003f8e2669e109ff7c8d9276225d6a09437cfd65cfdf0560869c4f8",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-08T11:35:20+00:00"
-    },
-    {
-      "id": "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-08T11:20:18+00:00"
-    },
-    {
-      "id": "3909ab152f48eaa91a65e81ac314bdad1a523bba6a7f96546dc67b9fb3fcf9b4",
-      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-08T10:50:20+00:00"
-    },
-    {
-      "id": "7fdfd15714b3131790e38c457e47381965a323fd12c855f3a9df670137c1d6ce",
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-08T10:49:13+00:00"
-    },
-    {
-      "id": "fd124ae59830e79f161880dd91dc4b0e391e4782856adf48ed15e69284c92b34",
-      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-08T10:40:24+00:00"
-    },
-    {
-      "id": "b4fbb2344a3a5b87e11bb8d2e7dea7bd6bc7c2fc36128aba4b7fc2a4a823300a",
-      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-      "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-08T10:30:19+00:00"
-    },
-    {
-      "id": "21a118af5a7fd0cba25f815a20ef197980e7717b964f7a9db13d48c93bdbeecb",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-08T09:57:06+00:00"
-    },
-    {
-      "id": "8ae9ca95953a109b8bf7aeff4928d06f68ff39202b9ea11ec41c6d9f865a74ab",
-      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-      "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-      "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-08T08:57:35+00:00"
-    },
-    {
-      "id": "70d03caf778b3247f1556315aff672406cb7e4075d3f062fdc66619fa731f510",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-08T08:48:17+00:00"
     }
   ]
 }
