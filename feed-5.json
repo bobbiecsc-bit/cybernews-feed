@@ -1,10 +1,118 @@
 {
-  "updated": "2026-12-17T04:33:35.415091+00:00",
+  "updated": "2026-12-17T12:18:38.414114+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS S",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-10T06:20:08+00:00"
+    },
+    {
+      "id": "d6e0f165296331d77dccb00de0daf56c1b203887877dc9a47ddf1994586bba30",
+      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+      "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "3fc67faed671041e1f41131f3c5687d2a2f3b5eba26c57a2a0bcbf9e0624f5dc",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-09T23:05:10+00:00"
+    },
+    {
+      "id": "e796232c43d6b38290bb0d713a3a24198a3bd48e15f002fd418829b8541201a0",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-09T20:57:15+00:00"
+    },
+    {
+      "id": "671702f3fca85e443399b99f328ed0aa47916f6c99bca2c964e9589d248169ff",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-09T20:11:08+00:00"
+    },
+    {
+      "id": "bc590a9d4d3129cabde3399aff3595955fef0156e4b27652c08185003113e654",
+      "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+      "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+      "source": "The Record",
+      "category": "vulnerability",
+      "date": "2026-12-09T19:51:56+00:00"
+    },
+    {
+      "id": "73fb1886a0be06beda5f23bc95725b99c3708e1d357348109bd38b81c1661a18",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
+      "source": "SANS ISC",
+      "category": "vulnerability",
+      "date": "2026-12-09T18:20:17+00:00"
+    },
+    {
+      "id": "f012440ab6131411a02e3b1a95d1977af58249815cf1e933e4e05993bf9a73ff",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
+      "source": "SANS ISC",
+      "category": "threat",
+      "date": "2026-12-09T18:12:08+00:00"
+    },
+    {
+      "id": "de2d04697837d65c78beb2a63e9383b3c417953abf3802fa1a0825e118296b35",
+      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-09T17:30:00+00:00"
+    },
+    {
+      "id": "be42a82a217addd4a94f90ec3268a65302bf4964fd0267408b94f87db91184a6",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-09T17:28:54+00:00"
+    },
+    {
+      "id": "c9e11de9164cd187d3cacb8dff6ef9597c5391d42682c95d937c41c9179076dc",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-09T15:52:58+00:00"
+    },
+    {
+      "id": "b49bbd8aa9d894a20b654d877f47e245be726f1ca9aa85cc84879f044b25af85",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-09T15:01:11+00:00"
+    },
     {
       "id": "180c455b0154719c0f3fe22422fca3178bbb0b180a4d1641c025ebf7ad32cc0e",
       "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
@@ -346,114 +454,6 @@
       "source": "Security Week",
       "category": "breach",
       "date": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "cf35b05754a24172e20635d1e7b87d56c76011b0954450aaba7ff80f5e04aa69",
-      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-08T15:45:00+00:00"
-    },
-    {
-      "id": "b8da251808e41e3e18b91afd7be3fcce656b35de6a58aea0e15bc275c9c4daf8",
-      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-      "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-08T15:02:56+00:00"
-    },
-    {
-      "id": "607006a094eef4ced92915fc2f2596bccbd23edd98d7d4153301d1066fa72424",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-08T15:01:11+00:00"
-    },
-    {
-      "id": "e02fa5234f6299e38d09b1cca6921a51bec6060af446c6c2b917cb1cac0d4962",
-      "title": "South Africa port operator declares Force Majeure after cyberattack",
-      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-08T14:47:00+00:00"
-    },
-    {
-      "id": "ecbd3cdb4923e5986ebd2e958535842548eb832260add2758189d8b5fc095f55",
-      "title": "NYC pension fund says vendor incident exposed member data",
-      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
-      "source": "The Record",
-      "category": "malware",
-      "date": "2026-12-08T14:41:00+00:00"
-    },
-    {
-      "id": "74be2487b40ebbed1e220cad0816f631f7b3fc1eceb9c544088a8ecc4e7dacbd",
-      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
-      "summary": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-08T14:40:00+00:00"
-    },
-    {
-      "id": "d49cc446e1bfc307791eb609e8ccb33144b23167b854bd65172d492c01880df4",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-08T13:31:48+00:00"
-    },
-    {
-      "id": "f26f9cf8d0027fed3b43f1182f548ef62e74e14fe477ee12c5b1a9dc1f7d6508",
-      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-08T13:29:32+00:00"
-    },
-    {
-      "id": "f54fdd5b22ab5b46d3fe0fd89b0c1f0a40e4b897d3941ea79d8304877cae0c83",
-      "title": "Siemens Mendix OIDC Provider",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provid",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "6d64b457e445c8836b7598c5fcb31c1c1f37a81f1a5cc02c146b62a79adf5759",
-      "title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "98768d50f2230d74fbe70cecab588395e738093a2d7afe9f0c2b8ee3dc67e117",
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "18015ed04b3dbb6c3b327ecb817e5a7920eafcd32a786e341aaefe1e66f4b5e3",
-      "title": "CEFALY Connected",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFAL",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
     }
   ]
 }
