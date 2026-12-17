@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-16T23:43:51.864659+00:00",
+  "updated": "2026-12-17T04:33:35.415091+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "180c455b0154719c0f3fe22422fca3178bbb0b180a4d1641c025ebf7ad32cc0e",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-09T14:54:01+00:00"
+    },
     {
       "id": "6796bc275394c3357d7980cff01c35bffa7a9d65f6683aec72c6af2c170f108e",
       "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
@@ -442,15 +451,6 @@
       "title": "CEFALY Connected",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFAL",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "id": "40db6e542283c42253f7e583496e4437062974edc3f85808666a15bfc134c32a",
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An",
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-08T12:00:00+00:00"
