@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-17T21:45:16.697952+00:00",
+  "updated": "2026-12-18T03:50:57.026101+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-16T19:26:51+00:00"
+    },
     {
       "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -445,15 +454,6 @@
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-15T12:40:00+00:00"
-    },
-    {
-      "id": "0523098e828357b03b3ebaa9c5fbdfee1b598ff8375ca2d7ccc879bf670438e9",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:35:00+00:00"
     }
   ]
 }
