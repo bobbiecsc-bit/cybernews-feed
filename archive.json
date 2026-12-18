@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-18T17:27:00.556885+00:00",
+  "updated": "2026-12-18T21:33:08.491356+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "a9d9c2845c9fdb0b41b52b355cfefcc4685cd67a75cb1f56713fece53e596a39",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-18T21:11:31+00:00"
+    },
+    {
+      "id": "a0648b0097d0a2f4db701b93df8e987037b37c99e0fc980636c23685678fa8ec",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-18T20:12:09+00:00"
+    },
+    {
+      "id": "534a0c47b29588de0557dd6d7feb0d1f6387229bcc99587f25f9bb33cc15669c",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-18T19:54:51+00:00"
+    },
+    {
+      "id": "0841f86686a722e741f38e34f38e03dcd9624f3794554bae8bffa368799513ae",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-18T17:45:31+00:00"
+    },
+    {
+      "id": "6842dc17ec396b108aed08124fdd4b723f1762f994b6cdba8c9ebfaffa280ff8",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T17:44:35+00:00"
+    },
     {
       "id": "dac1308081e24a48a6c3f9294740d3152ae2b57a237e5bbad8611b9ac404f610",
       "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
@@ -64,6 +109,15 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-18T12:02:23+00:00"
+    },
+    {
+      "id": "74d895ac5f3515e825d3d8d83873c210f3eedae0e7aaac0b06ec6d82b51ae8b4",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoic",
+      "source": "CISA Alerts",
+      "category": "vulnerability",
+      "date": "2026-12-18T12:00:00+00:00"
     },
     {
       "id": "f1a5853a4ff9e7ffd0d26d4f9c50714069c8f500bc381c88da2c90e96ff4a0d2",
@@ -2197,60 +2251,6 @@
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "396bdfaf7aa1e675cd6d7ecfff8c86d35a804b9ffff5c7382d8299131c957e06",
-      "title": "Sunhillo Sureline",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "f2ea3937199b6452f53d3189db9dcda735f48233aa77ace765ea7b01a615fe29",
-      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equ",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "0578992c795c5f0e1365249fc0da3d1260eb59d33ccc3f21452aae9609fc2863",
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sen",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "507423f05a0cbf790ed8ac542703989a824a4f1243bf09a011ab5f5cb6f798d5",
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exp",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "c71bfc74be683d4954cee383f20af4fca372b45aeed607e9033a73d6835edcf2",
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-10T11:32:54+00:00"
-    },
-    {
-      "id": "7e27685ee0760e88e6eb9ccfdafdc650787eb76ca163bf48e52e3ca9a058eeab",
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-10T11:19:29+00:00"
     }
   ]
 }
