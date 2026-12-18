@@ -1,7 +1,142 @@
 {
-  "updated": "2026-12-18T03:50:57.026101+00:00",
+  "updated": "2026-12-18T11:56:49.677959+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "f1a5853a4ff9e7ffd0d26d4f9c50714069c8f500bc381c88da2c90e96ff4a0d2",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-18T11:41:57+00:00"
+    },
+    {
+      "id": "f9a8b23a89fb60bde6286476e72921dadd38a3ae0ffcbed23e21e9f93cda1ab1",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-18T11:24:48+00:00"
+    },
+    {
+      "id": "45fe1c412d6498bc100c938ce4ec38718abecf5904f83c32f84c4a900ff619ff",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T11:13:35+00:00"
+    },
+    {
+      "id": "a85023fb2ba9ebd7dc2dc30eac42443b29aeeeaa064e911d03606d6ecbe349a0",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-18T11:04:15+00:00"
+    },
+    {
+      "id": "9081b49b64df400b36bd1246953c836a96d6632a36523940eefb79fb636e5d37",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-18T10:20:40+00:00"
+    },
+    {
+      "id": "397dab330672dc330fbfe402e1343f6fc4f02651db3660471179d32c4309d4a1",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-18T09:16:32+00:00"
+    },
+    {
+      "id": "bf4a88ce8c4e12befb7fc872a9e43eb8712e03f8712f94915003a493b4f94c3a",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-18T09:12:30+00:00"
+    },
+    {
+      "id": "dafd30c5f704d12ecfa0b8a967be568e5dea39af671b6da323ef969cdcca3473",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-18T09:06:31+00:00"
+    },
+    {
+      "id": "a7f4d78e53b2dc5d3ed3424d610387215b9d06c4c86fbc59c199de3ea500d7c3",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerabilit",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T08:56:08+00:00"
+    },
+    {
+      "id": "e164c92de51000c365003cc62c9791d6dfc676ba258958646ff4e475a1fd1cf0",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-18T08:13:51+00:00"
+    },
+    {
+      "id": "2bd2e75cb227c59153ad01707a655062eed57baa7317629db7f11162945ca34c",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaul",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-18T06:04:58+00:00"
+    },
+    {
+      "id": "5a1980c1988ffc52f923f84c9e692617bafae65cb7c96845d761a914334359dc",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on a",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T06:00:54+00:00"
+    },
+    {
+      "id": "c2b894121577beff70958242759d2c16ac64543b5cc33c702a247d77b3c7a75a",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:21:43+00:00"
+    },
+    {
+      "id": "725df4eb37f79e50da3b8141f9b02d06170fd39dd6c139096aed97897e8e4467",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass i",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:21:26+00:00"
+    },
+    {
+      "id": "892bd56fb5533e90580a33d89863a3530ef3e405d0ccc21159c41f88a4917924",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-20",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:18:19+00:00"
+    },
     {
       "id": "91b78feda1ea927d6c9fb8b097f0259184dd01230db9b0ea513998cfd53dc40d",
       "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
@@ -10,6 +145,33 @@
       "source": "SANS ISC",
       "category": "vulnerability",
       "date": "2026-12-18T01:04:20+00:00"
+    },
+    {
+      "id": "2c99498adffc5182c03170d3ad7c03c38e980eb1bf5c84dab827c548b5335128",
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "1496a28f9cd5e7890e68b60a9f8dea757147fca66e1aea489c715b1c1721c2b6",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "abbad10130c942a966e4dc73d1bfa5b8d395d0af8b112f2dd34db06e63fa2912",
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-18T00:00:00+00:00"
     },
     {
       "id": "bcd2b6e5002fddf8710811eb9ab73247cfdc8db3ca1e043daf43ab89cbe0cb50",
@@ -2089,168 +2251,6 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-10T06:25:53+00:00"
-    },
-    {
-      "id": "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS S",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-10T06:20:08+00:00"
-    },
-    {
-      "id": "d6e0f165296331d77dccb00de0daf56c1b203887877dc9a47ddf1994586bba30",
-      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
-      "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "3fc67faed671041e1f41131f3c5687d2a2f3b5eba26c57a2a0bcbf9e0624f5dc",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-09T23:05:10+00:00"
-    },
-    {
-      "id": "e796232c43d6b38290bb0d713a3a24198a3bd48e15f002fd418829b8541201a0",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-09T20:57:15+00:00"
-    },
-    {
-      "id": "671702f3fca85e443399b99f328ed0aa47916f6c99bca2c964e9589d248169ff",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-09T20:11:08+00:00"
-    },
-    {
-      "id": "bc590a9d4d3129cabde3399aff3595955fef0156e4b27652c08185003113e654",
-      "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-      "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
-      "source": "The Record",
-      "category": "vulnerability",
-      "date": "2026-12-09T19:51:56+00:00"
-    },
-    {
-      "id": "73fb1886a0be06beda5f23bc95725b99c3708e1d357348109bd38b81c1661a18",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
-      "source": "SANS ISC",
-      "category": "vulnerability",
-      "date": "2026-12-09T18:20:17+00:00"
-    },
-    {
-      "id": "f012440ab6131411a02e3b1a95d1977af58249815cf1e933e4e05993bf9a73ff",
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
-      "source": "SANS ISC",
-      "category": "threat",
-      "date": "2026-12-09T18:12:08+00:00"
-    },
-    {
-      "id": "de2d04697837d65c78beb2a63e9383b3c417953abf3802fa1a0825e118296b35",
-      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-      "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-09T17:30:00+00:00"
-    },
-    {
-      "id": "be42a82a217addd4a94f90ec3268a65302bf4964fd0267408b94f87db91184a6",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-09T17:28:54+00:00"
-    },
-    {
-      "id": "c9e11de9164cd187d3cacb8dff6ef9597c5391d42682c95d937c41c9179076dc",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-09T15:52:58+00:00"
-    },
-    {
-      "id": "b49bbd8aa9d894a20b654d877f47e245be726f1ca9aa85cc84879f044b25af85",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-09T15:01:11+00:00"
-    },
-    {
-      "id": "180c455b0154719c0f3fe22422fca3178bbb0b180a4d1641c025ebf7ad32cc0e",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-09T14:54:01+00:00"
-    },
-    {
-      "id": "6796bc275394c3357d7980cff01c35bffa7a9d65f6683aec72c6af2c170f108e",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has ",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-09T14:27:04+00:00"
-    },
-    {
-      "id": "2f203a3eca6812756f18d78f551845320af217c747769557d63cd2368efc8b83",
-      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-09T14:23:45+00:00"
-    },
-    {
-      "id": "b3099ce5ce0aff1c56ac59af6c59de4202862bf670e5b44e1d7be022c0947104",
-      "title": "Australia Post Data Breach Impacts 5.3 Million People",
-      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-09T13:59:31+00:00"
-    },
-    {
-      "id": "6ca7b4c1f116a83e00321fa89823935f8563d946c29197443cfbac34488ad067",
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-      "url": "https://therecord.media/japan-cyberattack-political-party",
-      "summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-09T13:45:00+00:00"
-    },
-    {
-      "id": "3647871ee242ce3964fa43e6c81934c58d00c9f9ab0ec108af9e74f3072c7209",
-      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-09T13:39:14+00:00"
     }
   ]
 }
