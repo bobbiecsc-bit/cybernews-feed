@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-19T03:46:12.731567+00:00",
+  "updated": "2026-12-19T11:27:16.499524+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-19T07:23:54+00:00"
+    },
+    {
+      "id": "712f9ddd456c9f3fb9197e3a6c733622ecb8160e146c6b61f0c4189af11217d9",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-19T06:49:06+00:00"
+    },
     {
       "id": "d457d4f47937b0f77f3135b8a9562535d90bf9e3dcf77e784e1a71994da578a8",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -294,7 +312,7 @@
       "id": "892bd56fb5533e90580a33d89863a3530ef3e405d0ccc21159c41f88a4917924",
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-20",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to co",
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-18T05:18:19+00:00"
@@ -2233,24 +2251,6 @@
       "source": "Security Week",
       "category": "threat",
       "date": "2026-12-10T12:29:25+00:00"
-    },
-    {
-      "id": "8fc9dbb0a0f5cfc565a4c912f35280e500eb95f8d4f5c14bee65667f3050d7ea",
-      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "malware",
-      "date": "2026-12-10T12:14:25+00:00"
-    },
-    {
-      "id": "dc2b27ca8faded0f6608249b5def845c3f6200d015f9df1a57ac4b8cb2c926ec",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp; CVE-2026-105519 Microsoft Windows Improper Resolution of Path Eq",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-10T12:00:00+00:00"
     }
   ]
 }
