@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-19T11:27:16.499524+00:00",
+  "updated": "2026-12-19T16:28:47.711025+00:00",
   "page": 5,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "1b26112c146fc375fa5d150115d821391860f45d4574ecd3ef0a37373bf6105c",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-11T20:16:48+00:00"
+    },
+    {
+      "id": "0338ff82f9ec236f964870d0716834d64ff81a44790c62dba54c6d9852673c59",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33616",
+      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" ",
+      "source": "SANS ISC",
+      "category": "vulnerability",
+      "date": "2026-12-11T18:57:58+00:00"
+    },
+    {
+      "id": "ce55a6ec022abdc65a5d37459e7343eb108d7c9bb1be670b43a50fad105465f0",
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-11T18:55:00+00:00"
+    },
+    {
+      "id": "7d1b3c3c2e08f88f8bdb40bb60c28423cfcf5b50c7eae6087f8dcc7d2d2b211e",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-11T18:20:25+00:00"
+    },
     {
       "id": "4e4babceed0bc230df5707f948266959ea3effbaf3dbabf5db4661c706d85a2f",
       "title": "Unpatched critical orjson Python library flaws allow code execution",
@@ -418,42 +454,6 @@
       "source": "The Record",
       "category": "breach",
       "date": "2026-12-10T14:21:00+00:00"
-    },
-    {
-      "id": "d0c85415aaa78f0acf4b3de836aa4bb2321ebd6a4fe89c5936e56a4d8ae09fc1",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-10T14:04:41+00:00"
-    },
-    {
-      "id": "07d2bfde15b0670fe68ff0d41826157d78b8bc9ced50520968c8a591502a5802",
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues ",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-10T14:00:57+00:00"
-    },
-    {
-      "id": "0cce3d5baca3ebdc0757e20bf5dabdf6b38cf1b137c8f02ca94956296199ff5f",
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-      "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-10T13:25:16+00:00"
-    },
-    {
-      "id": "573f0960ed9ddbe3c7385381b27bf98ce2188c3b05df2446dfa06f1a5fa93cad",
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-10T12:29:25+00:00"
     }
   ]
 }

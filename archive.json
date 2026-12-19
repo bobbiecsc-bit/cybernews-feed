@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-19T11:27:16.499524+00:00",
+  "updated": "2026-12-19T16:28:47.711025+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "685ebd8607c23003946a467bce41455359ccf15739dbd459711cc7dd1952775c",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "id": "6ef2aa8a40362a04aa78e2d59230dd016b0857fb08803df1df4386880746c3f7",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-19T15:17:34+00:00"
+    },
+    {
+      "id": "55f28be5cb2ba65389355da6db0a38fe9a4db783db2b0e83220e26dd234d2180",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-19T12:58:06+00:00"
+    },
+    {
+      "id": "b804abe81ce78d938e63b9abcf99ebc6235dfce8cfcd2465bce6f4d79bc40038",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-19T12:24:27+00:00"
+    },
     {
       "id": "237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6",
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -2215,42 +2251,6 @@
       "source": "The Record",
       "category": "breach",
       "date": "2026-12-10T14:21:00+00:00"
-    },
-    {
-      "id": "d0c85415aaa78f0acf4b3de836aa4bb2321ebd6a4fe89c5936e56a4d8ae09fc1",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-10T14:04:41+00:00"
-    },
-    {
-      "id": "07d2bfde15b0670fe68ff0d41826157d78b8bc9ced50520968c8a591502a5802",
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues ",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-10T14:00:57+00:00"
-    },
-    {
-      "id": "0cce3d5baca3ebdc0757e20bf5dabdf6b38cf1b137c8f02ca94956296199ff5f",
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-      "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-10T13:25:16+00:00"
-    },
-    {
-      "id": "573f0960ed9ddbe3c7385381b27bf98ce2188c3b05df2446dfa06f1a5fa93cad",
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-10T12:29:25+00:00"
     }
   ]
 }

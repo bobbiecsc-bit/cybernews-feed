@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-19T11:27:16.499524+00:00",
+  "updated": "2026-12-19T16:28:47.711025+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "49e7d9c0e64f60afc6b9f699a3e42a1885576ab686394a6c877292ea9ba788b9",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-16T15:00:10+00:00"
+    },
+    {
+      "id": "ceed1e59aaf75682e62042dd013a1ebb8f928472f3d726f7e3b7a5b0b27c4976",
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+      "url": "https://therecord.media/czech-republic-cyberattack-babis",
+      "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-16T14:45:00+00:00"
+    },
+    {
+      "id": "8d4960a1058a0575a851c68d17d615fae0f86327658fb7dcecbc8bbbdc459e4e",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-16T14:22:28+00:00"
+    },
+    {
+      "id": "84c7488b5c0d9c7b5846fd3659b4f9bef44b3c3adaeb068d45f8d4235caea25e",
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-16T13:30:00+00:00"
+    },
     {
       "id": "7756185d9725cd3c40ff638e4d4ad5bba8c85194f8810a5f07d71dce912a5089",
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -418,42 +454,6 @@
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "05f7bb79e195b8f41e9ca6feb2ded8fddb651007402bd3b7bfd879a51c2d95a2",
-      "title": "Siemens SICAM FCM Configurator",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The fo",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "ed1092dd511a2f6c1a169064115a6d3a7c8efaef4df92e9558c356c9311c3341",
-      "title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "a8971dc375bcd8a26a94204d8eee52513732d82098bbced377b4f2c6c306d58a",
-      "title": "Mitsubishi Electric GX Works3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project fil",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "319125f509a70d60c1b9a83b5d38275f9d9f78efbf9f50bd41a0d377a20d7bb3",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-15T11:37:57+00:00"
     }
   ]
 }
