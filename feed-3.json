@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-20T11:35:40.131743+00:00",
+  "updated": "2026-12-20T16:46:25.763990+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "cac03681124e0dfcebffe16cfcc725bc0f11ce3385487c7d1fd270ebed6d50e8",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-16T16:46:07+00:00"
+    },
     {
       "id": "3e6b682001d0a82b979496807c4516afc540db0d8d2c8a40c0f7d4d44258236b",
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -442,15 +451,6 @@
       "title": "Schneider Electric Google Brotli Decoder",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
       "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "65a4b832b6a1c93842e200c92c759a911f2461ac4a5c6ed188e96971732e48bb",
-      "title": "Siemens debsbom",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-15T12:00:00+00:00"
