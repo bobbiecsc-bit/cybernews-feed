@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-22T00:00:11.054476+00:00",
+  "updated": "2026-12-22T06:31:15.736965+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c49de12aff22ba27e16058518e7d467ff72119d62f68f5a514a4f648602dab08",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-18T12:53:57+00:00"
+    },
+    {
+      "id": "cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T12:02:23+00:00"
+    },
     {
       "id": "74d895ac5f3515e825d3d8d83873c210f3eedae0e7aaac0b06ec6d82b51ae8b4",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -433,24 +451,6 @@
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "id": "2996e85fd09019d5c69141d1b914f0b27852076a74898cb1d9f0dfc117553358",
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-440",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "id": "e41b7aeb875617fc233b30c9ad9bc98caaf894dfde6a0a04cedb4ca5e812a29b",
-      "title": "Netis Systems MW5360",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router &lt;=V1.0.1.7563 (",
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-17T12:00:00+00:00"

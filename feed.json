@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-22T00:00:11.054476+00:00",
+  "updated": "2026-12-22T06:31:15.736965+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciou",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-22T02:39:40+00:00"
+    },
+    {
+      "id": "03e08597edede43fb38fb514d345c2e710a9d382f20478bd8b9851c844e259ae",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-22T02:28:11+00:00"
+    },
     {
       "id": "b5adacb2321c57a365fdd5a1e6daad5af2a09212690c80de8baa8d1b6e280c51",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -436,24 +454,6 @@
       "source": "The Record",
       "category": "breach",
       "date": "2026-12-18T14:20:00+00:00"
-    },
-    {
-      "id": "c49de12aff22ba27e16058518e7d467ff72119d62f68f5a514a4f648602dab08",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-18T12:53:57+00:00"
-    },
-    {
-      "id": "cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-18T12:02:23+00:00"
     }
   ]
 }
