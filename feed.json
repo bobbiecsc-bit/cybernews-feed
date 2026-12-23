@@ -1,10 +1,136 @@
 {
-  "updated": "2026-12-23T13:02:44.474950+00:00",
+  "updated": "2026-12-23T22:32:02.170763+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "31a63791d215f8791db16fb81e84866cd674f3297a5ac8af0fce1e7348a2bd92",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-23T21:25:00+00:00"
+    },
+    {
+      "id": "8d6fb431b6771e507464fe2bd271ff83cb6d3efa73c7f33d70ef0627ee82b188",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-23T20:56:29+00:00"
+    },
+    {
+      "id": "2acac6b73ab1058dc9361fe50b3ef959497c63717138d08bfb949fd77d57f0af",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "id": "97dd3880847afd9a35e3aa4d061070e403e6963f1b45fe969e17e5d9d90b42e9",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T19:36:16+00:00"
+    },
+    {
+      "id": "fd56b5cbea44658e9b09152d391b290214af82c41ea29dd80956b2e67fdebe93",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-23T18:33:14+00:00"
+    },
+    {
+      "id": "b3c8df720cee7c1597497bceae8575142775cef8d1ff5e00941efaad35cf0597",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-23T16:50:51+00:00"
+    },
+    {
+      "id": "48310d2a9a64b75397391f6e6939f531ee888ba4856187ff19998fdf2c9abeec",
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-23T16:30:00+00:00"
+    },
+    {
+      "id": "a4d4fba3af4d839c90cab6d20b725cc51c2f6b1e097cedd5b5ad60f7be5a9263",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T16:09:00+00:00"
+    },
+    {
+      "id": "4664bbacdfcd35bbab5ed5ab2be562861a730275f2dd6f20a9b0f7d95b5749e4",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, whic",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T15:43:25+00:00"
+    },
+    {
+      "id": "793a4f6dfdb458c1a6357b98a140f9bdb350b470209d4dc5ce0a852ee1f3414f",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-23T15:29:06+00:00"
+    },
+    {
+      "id": "4458228db7165350cdfb1234b7a94ae737d2920fbae4f35121049734aceecd7e",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-23T15:00:10+00:00"
+    },
+    {
+      "id": "07f5519c41b491748ab3561e3335262fd7a8bb4f14002ed67b418891c9574812",
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-23T14:33:00+00:00"
+    },
+    {
+      "id": "a47d002bb0a2e760679170add014d674f4ebf8486b55b3ea2b4756b1d68beaaa",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-23T13:54:39+00:00"
+    },
+    {
+      "id": "f9697bff9c44be3c37f521519cbccd1cdef35342c48ebe9571910f5362174c60",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-23T13:49:52+00:00"
+    },
     {
       "id": "c15c7b0015660e5af9674b470f2a40d969b3964d92ec0d353c39735c13327189",
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -31,6 +157,15 @@
       "source": "The Hacker News",
       "category": "breach",
       "date": "2026-12-23T12:09:21+00:00"
+    },
+    {
+      "id": "c231f62fa3408ae2ca4c23ec67ac74c0afa2995c16574a15a6d2180e157a16e9",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nb",
+      "source": "CISA Alerts",
+      "category": "vulnerability",
+      "date": "2026-12-23T12:00:00+00:00"
     },
     {
       "id": "752dfec4380291bd831adf0e7849c54c52965323473fdaa267cbb7b077680b1b",
@@ -319,141 +454,6 @@
       "source": "Security Week",
       "category": "threat",
       "date": "2026-12-22T10:50:26+00:00"
-    },
-    {
-      "id": "274032c4af2c78e3829165b2c7ffe33de5ae1ec92755be50f79b169b68244b00",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-22T10:05:05+00:00"
-    },
-    {
-      "id": "ad39f5c54c9d787e619e501bf6b5e52fc179fe760b8a6f9d308dc39fd57c97ee",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-22T09:44:41+00:00"
-    },
-    {
-      "id": "9cf35704c6e8993b952d66e54f1d10c3bd8ed42f22bfe3bda0093ff6980bbc98",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-22T09:01:11+00:00"
-    },
-    {
-      "id": "5afb29413c9a6b4e79ee42620ed56a08eb0a1944349f6af27a09de2c12cd1444",
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-22T08:51:20+00:00"
-    },
-    {
-      "id": "f1d458d322948abba9cb6bf523a100672fd73a06b4c2723bbd89c7a607e30d76",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-22T07:06:58+00:00"
-    },
-    {
-      "id": "1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciou",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-22T02:39:40+00:00"
-    },
-    {
-      "id": "03e08597edede43fb38fb514d345c2e710a9d382f20478bd8b9851c844e259ae",
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-22T02:28:11+00:00"
-    },
-    {
-      "id": "b5adacb2321c57a365fdd5a1e6daad5af2a09212690c80de8baa8d1b6e280c51",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
-      "source": "Krebs on Security",
-      "category": "threat",
-      "date": "2026-12-21T23:05:56+00:00"
-    },
-    {
-      "id": "c5e761caf55380e212b801b1adc841cad599cf8e9dba0501610eb84d3d2c748a",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-21T23:00:16+00:00"
-    },
-    {
-      "id": "a50a43c79d4c620bc7b7b88df24166b60b15cc8204e232e52ece601c669c5714",
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-21T21:20:00+00:00"
-    },
-    {
-      "id": "64d0ad083c16361eb640b412d974b188c93ed9ac46364bbe219c06a194bb8af5",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-21T19:02:59+00:00"
-    },
-    {
-      "id": "7bc89b367315124300236371d78c8870a3764deac9193244325d474785f0b15c",
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer envi",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-21T18:53:31+00:00"
-    },
-    {
-      "id": "ff19f4154fff0bdb5a24ca23437e25123e67c15268febc06a30043d4eaea5045",
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains s",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-21T18:09:44+00:00"
-    },
-    {
-      "id": "21c67fe30bd2029d453c2f329748785d16a8e3be322438cc4ff5f0ac5c63ec07",
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Wi",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-21T17:56:57+00:00"
-    },
-    {
-      "id": "736612ecf12ed00d11d71655b8d1e41ba77a0bfa94a7406a5a29a1187a2796c3",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-21T16:15:00+00:00"
     }
   ]
 }
