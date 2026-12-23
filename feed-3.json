@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-22T18:42:50.886202+00:00",
+  "updated": "2026-12-23T04:41:44.712250+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "abbad10130c942a966e4dc73d1bfa5b8d395d0af8b112f2dd34db06e63fa2912",
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "bcd2b6e5002fddf8710811eb9ab73247cfdc8db3ca1e043daf43ab89cbe0cb50",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-17T20:19:23+00:00"
+    },
+    {
+      "id": "af1fcb95c075e1327ce739e6ae6852dbdcf97ebc0002e9faec9323587539c3f4",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed t",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-17T19:48:21+00:00"
+    },
+    {
+      "id": "e4ecb6da9d95a11243b9d2b51b1406ea84cadb5a9d01f9f306e327a5d16c8f5b",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-17T19:24:00+00:00"
+    },
     {
       "id": "1a4b4bb3f56f203a280b96f051b23af7d0e6542f3a209978947f34c113ed62df",
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -418,42 +454,6 @@
       "source": "Bleeping Computer",
       "category": "vulnerability",
       "date": "2026-12-16T20:42:34+00:00"
-    },
-    {
-      "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-16T19:26:51+00:00"
-    },
-    {
-      "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-16T19:04:36+00:00"
-    },
-    {
-      "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-16T18:49:03+00:00"
-    },
-    {
-      "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-16T18:15:05+00:00"
     }
   ]
 }
