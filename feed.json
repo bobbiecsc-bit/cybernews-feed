@@ -1,10 +1,127 @@
 {
-  "updated": "2026-12-23T04:41:44.712250+00:00",
+  "updated": "2026-12-23T13:02:44.474950+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c15c7b0015660e5af9674b470f2a40d969b3964d92ec0d353c39735c13327189",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T12:56:04+00:00"
+    },
+    {
+      "id": "48b1fa654dd59d510b0d936d885a2952e5d25ca23c08d139cfc34713ed201a52",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces an",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T12:16:48+00:00"
+    },
+    {
+      "id": "d8c3119d64c6f2b4ee36d6f7605ecca093d751cd2c26792f2727093d39a5374a",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-23T12:09:21+00:00"
+    },
+    {
+      "id": "752dfec4380291bd831adf0e7849c54c52965323473fdaa267cbb7b077680b1b",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-23T11:49:58+00:00"
+    },
+    {
+      "id": "54049e9b12cae2ee9878722dbe86528e6670c6780c0e83de290da164f4237a35",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T11:41:17+00:00"
+    },
+    {
+      "id": "0abda17ccc7f50053c94541d7a2ccc37df143216503b90e09a28725f9b4b62be",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-23T10:40:05+00:00"
+    },
+    {
+      "id": "06bbdc7dd2993926fffb8229580e91519e8f4cc634665ac5a58d8a749d14f52d",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credent",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-23T10:00:46+00:00"
+    },
+    {
+      "id": "3380de9b3fc1eca463c90f7747c82bd586fa1a16a9b65c5a268e7e42e14cb212",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-23T09:34:17+00:00"
+    },
+    {
+      "id": "4e0e490dcdf305e382a6ed9d9dde3794e88f3e768dac3c3a9c6855083a40b22a",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-23T09:22:29+00:00"
+    },
+    {
+      "id": "559375bedc0962f3e47425f86bf3484a5ff2be932889d31802133c9a3c9ee9a4",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-23T09:15:10+00:00"
+    },
+    {
+      "id": "4dd3bd62ddb05d2790b43c4fd8a963d2a253e23b49946ad97ab67a5c290d6b35",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-23T08:30:49+00:00"
+    },
+    {
+      "id": "6ecc14606646cf0568c8956ac6cbee8d065ae724bed37c8759e43a65f68fa334",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way b",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-23T08:06:55+00:00"
+    },
+    {
+      "id": "354ea8b7c838607a091f3650ee50bf06fa8dda8c8986bee98f423a08107dad66",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-23T06:47:22+00:00"
+    },
     {
       "id": "f3449fcf073e300b23ab9990ee0b016277c46c4afa03c86fc26e26bc1bc1f2e2",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -99,7 +216,7 @@
       "id": "cff8b466aade372bcc0443c95b2b47678ebb7587263024a5c827267c4998c0c3",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has bee",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI pa",
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-22T14:53:38+00:00"
@@ -337,123 +454,6 @@
       "source": "The Record",
       "category": "threat",
       "date": "2026-12-21T16:15:00+00:00"
-    },
-    {
-      "id": "70e7cc9552d3c1ac57bda737b0117017432566b06eb444fd31aa724c581b2e2e",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-21T16:01:21+00:00"
-    },
-    {
-      "id": "caa805b824a98fa821f8ea7a57a58c7f5d358683ab7d4d3c61612762fd75af52",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-21T15:26:55+00:00"
-    },
-    {
-      "id": "d25667245801918d64180c7937bf29f3dbda143a227ce3dc568f5d1975d203fb",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-21T15:10:41+00:00"
-    },
-    {
-      "id": "656b04257dac10fd5b0d3ce96f090e3f6e38be2aaf70bf3523c31d3ca4c98175",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-21T15:01:11+00:00"
-    },
-    {
-      "id": "9715a084e8b2db606b94dd1118907985a19667855f966744364c2a554d47eb41",
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "id": "fa4dc7286d6223bcaf3d5682960669829f38b93eb65008d9d02173281fa4e42a",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "id": "9a266eacac55e727afc9b8b6a81456699930375310e8336dc2f50588c199a2af",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-21T13:45:35+00:00"
-    },
-    {
-      "id": "dd92aac9d89f0160bc1bf5b52d03b8bde7e9f0fb3b6b1aefe5f967446c2780b5",
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-21T13:15:00+00:00"
-    },
-    {
-      "id": "b2bcd6346d2677357b262364fc38f3e2350e0f98089a5c98929ef72f5519c8ec",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-21T12:56:24+00:00"
-    },
-    {
-      "id": "2d8286c6ac5c37eb924929bf2d7901e23f87985937d25cfe0d7564d2554251fb",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install coun",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-21T12:29:54+00:00"
-    },
-    {
-      "id": "bf4cbc5b8cc44b00e091dbe9c44cf842f4bc96302c1af6d59d21cce5c1731ed8",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script ca",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-21T12:21:36+00:00"
-    },
-    {
-      "id": "7d78099d88e368e5980ccba9d38359f26944b48e27291aac4542b6251b0aeab2",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "summary": "&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "source": "SANS ISC",
-      "category": "threat",
-      "date": "2026-12-21T12:07:47+00:00"
-    },
-    {
-      "id": "bc5697cd3cf6469ea80d6e3ec90bf6b88c099b83901ebb3a54417d94ff1740f0",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-21T11:38:02+00:00"
     }
   ]
 }
