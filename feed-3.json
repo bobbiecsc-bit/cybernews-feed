@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-24T13:11:30.072797+00:00",
+  "updated": "2026-12-24T22:27:43.245081+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "385c9023f23c67bb74a1ef1a276b556b49bda676d9a734889809eb0f75e68932",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "id": "685ebd8607c23003946a467bce41455359ccf15739dbd459711cc7dd1952775c",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "id": "69409391dcca332bda7678e8ddb8c865e65949d991356f2ff4409acb3beef47b",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "id": "6ef2aa8a40362a04aa78e2d59230dd016b0857fb08803df1df4386880746c3f7",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-19T15:17:34+00:00"
+    },
     {
       "id": "55f28be5cb2ba65389355da6db0a38fe9a4db783db2b0e83220e26dd234d2180",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -418,42 +454,6 @@
       "source": "Bleeping Computer",
       "category": "malware",
       "date": "2026-12-17T17:32:37+00:00"
-    },
-    {
-      "id": "53ccede5130ce8b5de8ec8dc980d3e1f3d2cc60567a7326a0acb48c8255d22ae",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-17T16:38:25+00:00"
-    },
-    {
-      "id": "ca265c59c926456fa022ccaf4ff141f1df73880f7ce15e711bfad816b518686f",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-17T15:01:11+00:00"
-    },
-    {
-      "id": "c833047ec9875b4745e03df7054c06c6e22bd71e3932bc77a7220594dc3ed3f0",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-17T14:55:00+00:00"
-    },
-    {
-      "id": "63680ff5e096b1698ebf2ac94648badc2faf3d6a329723f6e1ac52e105801490",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying age",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-17T14:49:19+00:00"
     }
   ]
 }

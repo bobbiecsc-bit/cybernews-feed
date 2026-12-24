@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-24T13:11:30.072797+00:00",
+  "updated": "2026-12-24T22:27:43.245081+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-24T20:35:45+00:00"
+    },
+    {
+      "id": "d99f24c7d7d13030b48c91392be88056b0d1d0b5c18955c7d220c7d536bd6306",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T16:02:30+00:00"
+    },
+    {
+      "id": "08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-24T14:06:20+00:00"
+    },
+    {
+      "id": "a71864a518900ff6a13f86117dd674edd12605e6acbbd8f6cf5eebcade2e6821",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-24T14:00:43+00:00"
+    },
     {
       "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -2212,42 +2248,6 @@
       "title": "Siemens debsbom",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "786db45c3f33c38589949d03fdcbaeb860e14d694dcfe939439078a5eb0558b2",
-      "title": "Advance Care IP Nurse Call System",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Ve",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "bbbd8e791a18819a4627bdb6c941b3e095edeb3aa151bc122ad63db1f8b8d7a4",
-      "title": "Siemens Private Mendix Platform",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "05f7bb79e195b8f41e9ca6feb2ded8fddb651007402bd3b7bfd879a51c2d95a2",
-      "title": "Siemens SICAM FCM Configurator",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The fo",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "ed1092dd511a2f6c1a169064115a6d3a7c8efaef4df92e9558c356c9311c3341",
-      "title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE",
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-15T12:00:00+00:00"
