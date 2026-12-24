@@ -1,10 +1,100 @@
 {
-  "updated": "2026-12-24T04:47:26.815994+00:00",
+  "updated": "2026-12-24T13:11:30.072797+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-24T13:02:50+00:00"
+    },
+    {
+      "id": "06498c5f43186a01bb8844a9f2dde11720801d986470b887d6dd6afb72b98b48",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-24T12:34:14+00:00"
+    },
+    {
+      "id": "8b3267b39a54f637824b12a4f735d4ac788c77adeee7f9bc1a0acbf1cd5d2a83",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-24T12:25:47+00:00"
+    },
+    {
+      "id": "9e617e06c644f87c25256af2e11c79952e4fdba6b842d1e8074f0562c4179f9a",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-24T12:19:04+00:00"
+    },
+    {
+      "id": "149133e2d413c7a46f70c0a3a52f71ccb8dc80fe1bfa21d1c409f8c58945bd31",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-24T10:50:25+00:00"
+    },
+    {
+      "id": "1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-24T09:49:51+00:00"
+    },
+    {
+      "id": "512773064f91325065acc40b250154451eaf91d8f8735cedea90553d9fd7d9b0",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-24T09:24:19+00:00"
+    },
+    {
+      "id": "ce0a01345b9eb5a20a05eb29b748ca46cde937c8481ff8979724d34db9a57d5f",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T09:24:16+00:00"
+    },
+    {
+      "id": "1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T06:32:03+00:00"
+    },
+    {
+      "id": "345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T05:48:28+00:00"
+    },
     {
       "id": "31a63791d215f8791db16fb81e84866cd674f3297a5ac8af0fce1e7348a2bd92",
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -364,96 +454,6 @@
       "source": "Security Week",
       "category": "vulnerability",
       "date": "2026-12-22T14:30:00+00:00"
-    },
-    {
-      "id": "6f67fac03669ff07737c8da803b96783245cff25fdd088834e356a117b089183",
-      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-22T14:15:00+00:00"
-    },
-    {
-      "id": "cd7a04bbac9fcdb571199712a30ab1a853d3d512899cb629c4a1a65b88a63e86",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-22T13:47:29+00:00"
-    },
-    {
-      "id": "3081b6130f10f2ad687b9f7f4d45896565dc8467bffd36de8e3d7e997685fb99",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-22T13:33:46+00:00"
-    },
-    {
-      "id": "b9cc5193e3362cf906c4c6295095ddeeddfc91c68c31dc8269e4e6ad76c657c3",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-22T12:26:58+00:00"
-    },
-    {
-      "id": "e3348881bd5d553574f5c05793cc6d464d80629c73fcc8807db1ddb24c6b2615",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-22T12:18:55+00:00"
-    },
-    {
-      "id": "02c455e249e08c9af7aa025b65f93861141d77d8abc61613c89c482732d7faf2",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "id": "a05aa314a345085b062543b67bbbde8628c1c81703c4647ed86d8d175349d761",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilitie",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "id": "6349c326bdd2ab3a72cbc74515d37d1dafe81f02ea46325eb51d2ec51f7439c3",
-      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-22T11:52:33+00:00"
-    },
-    {
-      "id": "a975261c6ae60f38284cf06819c68fc1043e54fc17622b5c25ca53d63eeaf94e",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-22T11:11:31+00:00"
-    },
-    {
-      "id": "3be33b8b4a2e75b2547ed3c1f6d35b0b3f78a268a762ea2be26656cf2745087b",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-22T10:50:26+00:00"
     }
   ]
 }

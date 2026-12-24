@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-24T04:47:26.815994+00:00",
+  "updated": "2026-12-24T13:11:30.072797+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-24T13:02:50+00:00"
+    },
+    {
+      "id": "06498c5f43186a01bb8844a9f2dde11720801d986470b887d6dd6afb72b98b48",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "threat",
+      "date": "2026-12-24T12:34:14+00:00"
+    },
+    {
+      "id": "8b3267b39a54f637824b12a4f735d4ac788c77adeee7f9bc1a0acbf1cd5d2a83",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-24T12:25:47+00:00"
+    },
+    {
+      "id": "9e617e06c644f87c25256af2e11c79952e4fdba6b842d1e8074f0562c4179f9a",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-24T12:19:04+00:00"
+    },
+    {
+      "id": "149133e2d413c7a46f70c0a3a52f71ccb8dc80fe1bfa21d1c409f8c58945bd31",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-24T10:50:25+00:00"
+    },
+    {
+      "id": "1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-24T09:49:51+00:00"
+    },
+    {
+      "id": "512773064f91325065acc40b250154451eaf91d8f8735cedea90553d9fd7d9b0",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-24T09:24:19+00:00"
+    },
+    {
+      "id": "ce0a01345b9eb5a20a05eb29b748ca46cde937c8481ff8979724d34db9a57d5f",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T09:24:16+00:00"
+    },
+    {
+      "id": "1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T06:32:03+00:00"
+    },
+    {
+      "id": "345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-24T05:48:28+00:00"
+    },
     {
       "id": "31a63791d215f8791db16fb81e84866cd674f3297a5ac8af0fce1e7348a2bd92",
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -2161,96 +2251,6 @@
       "source": "CISA Alerts",
       "category": "vulnerability",
       "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "a8971dc375bcd8a26a94204d8eee52513732d82098bbced377b4f2c6c306d58a",
-      "title": "Mitsubishi Electric GX Works3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project fil",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "319125f509a70d60c1b9a83b5d38275f9d9f78efbf9f50bd41a0d377a20d7bb3",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-15T11:37:57+00:00"
-    },
-    {
-      "id": "be71752111ac6ca70b049557e740a5da34112df14ca25a129936550ef3ac8879",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "malware",
-      "date": "2026-12-15T11:29:22+00:00"
-    },
-    {
-      "id": "c157087e4efda944e37ec2c02e19a5b93e1c99765f093d4c0e534f5869ce9294",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-15T11:14:19+00:00"
-    },
-    {
-      "id": "69cb2faea04d6df8fcec4efae854a957dad330e6c1b4befb3ea75e4c2143f388",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-15T09:27:30+00:00"
-    },
-    {
-      "id": "83d46b96bd2709573986f3e49a546e1d05d6b1fd8733c803902058f90c69b117",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-15T08:55:30+00:00"
-    },
-    {
-      "id": "0f8bc691d9a8119f0e951100d4c5651485a90f7661afa415b805bda169cc2a31",
-      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-15T07:56:38+00:00"
-    },
-    {
-      "id": "c21cd2555f3203e07067e404c84d1209b7640c0a54a44162fcfb4ecc703bafda",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-15T07:29:12+00:00"
-    },
-    {
-      "id": "b9b5ae5da7aee7c87b4badf29945c2d5339bd122ea431b90d2939480911a5713",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-14T21:56:54+00:00"
-    },
-    {
-      "id": "898c6464c1b008c70fced072b00138a43f504dce6f512c4c2d589d301b3c70ec",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-12-14T20:59:49+00:00"
     }
   ]
 }
