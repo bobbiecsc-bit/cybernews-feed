@@ -1,10 +1,64 @@
 {
-  "updated": "2026-12-25T04:32:00.052803+00:00",
+  "updated": "2026-12-25T12:59:56.958066+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "af1fcb95c075e1327ce739e6ae6852dbdcf97ebc0002e9faec9323587539c3f4",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed t",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-17T19:48:21+00:00"
+    },
+    {
+      "id": "e4ecb6da9d95a11243b9d2b51b1406ea84cadb5a9d01f9f306e327a5d16c8f5b",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-17T19:24:00+00:00"
+    },
+    {
+      "id": "1a4b4bb3f56f203a280b96f051b23af7d0e6542f3a209978947f34c113ed62df",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-17T18:55:47+00:00"
+    },
+    {
+      "id": "a8e86eb5282032fbddc7d8b3828ed317f1c76cdbebd5394366f7b59c7f215854",
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-17T18:35:51+00:00"
+    },
+    {
+      "id": "818c5768af1a0cb8c588c06cc5a25eedf0f0dc0d64a1bc4c095ba80c43f4c669",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-17T17:45:00+00:00"
+    },
+    {
+      "id": "3ca778241461d5be6eb76a9f7efe50ff595d19a4429df17f5ab1d160f32760ac",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "source": "Bleeping Computer",
+      "category": "malware",
+      "date": "2026-12-17T17:32:37+00:00"
+    },
     {
       "id": "53ccede5130ce8b5de8ec8dc980d3e1f3d2cc60567a7326a0acb48c8255d22ae",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -400,60 +454,6 @@
       "source": "Bleeping Computer",
       "category": "vulnerability",
       "date": "2026-12-16T19:04:36+00:00"
-    },
-    {
-      "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-16T18:49:03+00:00"
-    },
-    {
-      "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-16T18:15:05+00:00"
-    },
-    {
-      "id": "a0b424260c08aea0cc215ad6ed9886306bd2dced5c653e4002716742f4cdf900",
-      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-      "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-16T17:24:00+00:00"
-    },
-    {
-      "id": "a55e01e3a2a41ea8a86e6d4dea3b834bdb703c208eaa26275333b0f046ff60ba",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, o",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-16T17:00:55+00:00"
-    },
-    {
-      "id": "af2ba41796a2337980b53ee640b6c4b80c0927a1b20534fb95c2400d2e3d1e96",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-16T16:56:17+00:00"
-    },
-    {
-      "id": "cac03681124e0dfcebffe16cfcc725bc0f11ce3385487c7d1fd270ebed6d50e8",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-16T16:46:07+00:00"
     }
   ]
 }

@@ -1,10 +1,64 @@
 {
-  "updated": "2026-12-25T04:32:00.052803+00:00",
+  "updated": "2026-12-25T12:59:56.958066+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "e7d252bd939d6b55de23f58b8b3a772fb75ea04acf593853330750ad6a76d870",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-25T12:33:46+00:00"
+    },
+    {
+      "id": "1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-25T10:01:01+00:00"
+    },
+    {
+      "id": "b53c2986a4bf29d6e1f30831fc63e8202e3c093b0f56c572867af9afdf5c54e3",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-25T09:15:38+00:00"
+    },
+    {
+      "id": "959925edd58a103761fdf212817470293ff52b9d13098b646b9cb07ab7e4f353",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-25T06:53:34+00:00"
+    },
+    {
+      "id": "7817774d5d0affaa92c82d3712a9b3c0071d05e5b617424c9ccf873138212b55",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-25T06:09:38+00:00"
+    },
+    {
+      "id": "b9ca2ca4fb5a1a14954c28eac44a17c1bc8e00293cc495bd7218efbb8f3c94c8",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
+      "source": "The Hacker News",
+      "category": "malware",
+      "date": "2026-12-25T05:46:28+00:00"
+    },
     {
       "id": "58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -400,60 +454,6 @@
       "source": "Bleeping Computer",
       "category": "breach",
       "date": "2026-12-22T21:25:12+00:00"
-    },
-    {
-      "id": "b591cf176e8d1df610720e04538736109a3f557388ad6e8010c7729fe998303c",
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-22T18:51:00+00:00"
-    },
-    {
-      "id": "103d800d193f97bdf1c13cc3648a00fb3da04135b01c013aa6061eb81a0732f8",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-22T17:42:41+00:00"
-    },
-    {
-      "id": "a9486fa21102262b15288fdcf42bdbc95161f3b2badc748a699010bb093385d9",
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "url": "https://therecord.media/uk-labor-party-data-breach",
-      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-22T17:39:00+00:00"
-    },
-    {
-      "id": "e36010b9c6506c1f649f3ad5677154f3782b97bf21cd87cd690c566438a8533a",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-22T16:33:51+00:00"
-    },
-    {
-      "id": "bf5cae539fd59ecf62b2fcb9dfc4586af9a75664998fb972cb85a1907004676a",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "source": "Bleeping Computer",
-      "category": "malware",
-      "date": "2026-12-22T16:32:08+00:00"
-    },
-    {
-      "id": "e20c2abcfe640c782902858b85bb0bd3499201da37a195cab051d976efbf49ff",
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-22T16:20:00+00:00"
     }
   ]
 }
