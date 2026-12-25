@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-25T12:59:56.958066+00:00",
+  "updated": "2026-12-25T22:27:00.287140+00:00",
   "total": 250,
   "articles": [
+    {
+      "id": "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "id": "29356c40f4d45a359bb0c119b54725a566914082d1b249efa94a4749358fdcca",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-25T17:19:21+00:00"
+    },
+    {
+      "id": "6db379bbc81eb79d467da42aced22624be66a50d4d77dea66233ccd6c5bc77d2",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-25T15:53:47+00:00"
+    },
+    {
+      "id": "e20a35b45bf7aaf4769a86a0edd719cfd97902e39de245b571d9338b8a7e094d",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-25T15:21:32+00:00"
+    },
     {
       "id": "e7d252bd939d6b55de23f58b8b3a772fb75ea04acf593853330750ad6a76d870",
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -2215,42 +2251,6 @@
       "source": "Security Week",
       "category": "breach",
       "date": "2026-12-15T13:19:29+00:00"
-    },
-    {
-      "id": "8fd83b28fae8a90d46e48120719f1feaf497ee8dbfdc393dd0b52a958e4c09db",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-15T12:54:33+00:00"
-    },
-    {
-      "id": "b1149635f405707a10095fc357e47a8b21b82fd38537842a7f1d0bb5720e5594",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker ",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-15T12:40:00+00:00"
-    },
-    {
-      "id": "0523098e828357b03b3ebaa9c5fbdfee1b598ff8375ca2d7ccc879bf670438e9",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:35:00+00:00"
-    },
-    {
-      "id": "db4fb5141c9747f36bc80b5d7478d160a9529bb0fa533f20ec9c6b55dc8531f0",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-15T12:28:46+00:00"
     }
   ]
 }

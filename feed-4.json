@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-25T12:59:56.958066+00:00",
+  "updated": "2026-12-25T22:27:00.287140+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "892bd56fb5533e90580a33d89863a3530ef3e405d0ccc21159c41f88a4917924",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to co",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:18:19+00:00"
+    },
+    {
+      "id": "91b78feda1ea927d6c9fb8b097f0259184dd01230db9b0ea513998cfd53dc40d",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x",
+      "source": "SANS ISC",
+      "category": "vulnerability",
+      "date": "2026-12-18T01:04:20+00:00"
+    },
+    {
+      "id": "abbad10130c942a966e4dc73d1bfa5b8d395d0af8b112f2dd34db06e63fa2912",
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "bcd2b6e5002fddf8710811eb9ab73247cfdc8db3ca1e043daf43ab89cbe0cb50",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-17T20:19:23+00:00"
+    },
     {
       "id": "af1fcb95c075e1327ce739e6ae6852dbdcf97ebc0002e9faec9323587539c3f4",
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
@@ -418,42 +454,6 @@
       "source": "The Record",
       "category": "breach",
       "date": "2026-12-16T20:52:00+00:00"
-    },
-    {
-      "id": "76a7bbcd8c797bd37b9feb57985f576d57473396f9d95586d4e7e4f329c2cbb6",
-      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-      "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-16T20:43:00+00:00"
-    },
-    {
-      "id": "f01c21f5df2ef6042c262912ccc8b9c970ab5b172f79e153562a565f642fcab9",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-16T20:42:34+00:00"
-    },
-    {
-      "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-16T19:26:51+00:00"
-    },
-    {
-      "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-16T19:04:36+00:00"
     }
   ]
 }
