@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-26T04:29:41.195020+00:00",
+  "updated": "2026-12-26T12:22:58.223593+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c2b894121577beff70958242759d2c16ac64543b5cc33c702a247d77b3c7a75a",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:21:43+00:00"
+    },
+    {
+      "id": "725df4eb37f79e50da3b8141f9b02d06170fd39dd6c139096aed97897e8e4467",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass i",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-18T05:21:26+00:00"
+    },
     {
       "id": "892bd56fb5533e90580a33d89863a3530ef3e405d0ccc21159c41f88a4917924",
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
@@ -436,24 +454,6 @@
       "source": "Bleeping Computer",
       "category": "breach",
       "date": "2026-12-16T22:32:21+00:00"
-    },
-    {
-      "id": "1e64354fdf3d7ace9931077291fccdf7672acfa2b9bf02cab1f047f97d160a26",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-16T21:37:40+00:00"
-    },
-    {
-      "id": "688d050c9b7d7e9c51c3c644f2a722841fbccfea16fc3789907d3d6ed0765d2d",
-      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-      "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-      "source": "The Record",
-      "category": "breach",
-      "date": "2026-12-16T20:52:00+00:00"
     }
   ]
 }
