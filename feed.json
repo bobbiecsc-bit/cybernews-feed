@@ -1,10 +1,217 @@
 {
-  "updated": "2026-12-29T01:27:32.495007+00:00",
+  "updated": "2026-12-29T14:29:31.577697+00:00",
   "page": 1,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "a867c9b175e644752ba5b7b3e3dd9ff42f7dbb9e5002a88cad351c59f3c3e10b",
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-29T13:30:00+00:00"
+    },
+    {
+      "id": "6728a53f02e685c1473d95b908d751ba288b465ba29f9df51ef010641e1340f1",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private net",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-29T13:27:00+00:00"
+    },
+    {
+      "id": "06bb7bd258ce1dc38d43a2fec2a82d70c23b47caef531486d51ebc7954e1de99",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-29T13:00:19+00:00"
+    },
+    {
+      "id": "de7af41a0586752a55a125cfb780c9511ff09cb73c6377cdbc334fdcab89687d",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T12:46:39+00:00"
+    },
+    {
+      "id": "9b064897a592f374c49f1878d7cb99694bccb7b47bd0d63190fe7b4586912cdc",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T12:31:15+00:00"
+    },
+    {
+      "id": "384c237ec4143596b020ac8913dd58f754919522f612684dd5a2a486f79b0d13",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-29T12:28:42+00:00"
+    },
+    {
+      "id": "be18a232f8b69f2f9f81570fde854ea0fb83669031208e564d4e4a0b16a78b48",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job",
+      "source": "The Hacker News",
+      "category": "threat",
+      "date": "2026-12-29T12:15:11+00:00"
+    },
+    {
+      "id": "d64f7e627609de26655edbf7aa498b9e846f7b88372b6570c49e05e8b09e6446",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T12:03:05+00:00"
+    },
+    {
+      "id": "d9548819061d6d7b9ae4cbe377c1fdad298ae29f5d51a64a1bee596f188cd257",
+      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "summary": "&#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+      "source": "SANS ISC",
+      "category": "threat",
+      "date": "2026-12-29T11:22:43+00:00"
+    },
+    {
+      "id": "bfa6ba27c7b7e201e5ed4082dbeb5345a368033f86861b3166f13824836f29ae",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-29T10:50:00+00:00"
+    },
+    {
+      "id": "0bc774829ddb7a66505140e3c10e4f23a6f09bcc107a2f23217a2805b273c2f2",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-29T10:25:43+00:00"
+    },
+    {
+      "id": "f1b4936fcbbad5c8f66f9fd1d10e3f80ba3f87c0d6a3ae9461e668be6de10b4c",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-29T09:16:32+00:00"
+    },
+    {
+      "id": "5157e059c190eb51822462d4a007b8cc44755ec9c815b0fba79a221d7aadbf27",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "vulnerability",
+      "date": "2026-12-29T08:42:00+00:00"
+    },
+    {
+      "id": "fd70d8dd5ec483fe67faf213e21cb745dd781530cd7d6befad6c4301bbc545d6",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-29T08:22:46+00:00"
+    },
+    {
+      "id": "e19ccfcf9c60494b20ad6a73ebfc3b7396a61653cab9c15501f6c3573abc1052",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-29T08:14:58+00:00"
+    },
+    {
+      "id": "342f77946780c1c80571b029dac980be1121ec87fce42b0d90f0095aaacdee3f",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T07:50:25+00:00"
+    },
+    {
+      "id": "456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T04:18:04+00:00"
+    },
+    {
+      "id": "3bc5bd7cdf7740126638ece6a57b0359cb66f5d0c5195fc66ce082ab1c80decf",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-29T04:07:44+00:00"
+    },
+    {
+      "id": "25292a9e203e600b8c91f2aee344233399568ab7118d34e70045be2d30787d26",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-29T03:48:40+00:00"
+    },
+    {
+      "id": "2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T03:36:54+00:00"
+    },
+    {
+      "id": "507c76e35e2e8a71079f7c82bbfa59778169c24162b493321065ce3930022472",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostl",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-29T03:18:00+00:00"
+    },
+    {
+      "id": "4421ce592d73d19df656c9f74df836577b270a3361cdbbaeb0f5785e0b9b29a3",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-29T03:17:05+00:00"
+    },
+    {
+      "id": "cd012c811f7ff589031790a29ddc51499cebd40aa9660dc663146714cc6444e2",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T03:01:25+00:00"
+    },
     {
       "id": "60cc62fe113ab322c08d7a354c07bcfd63e0b6e86c9814051b50a1a00f9f5e51",
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -61,7 +268,7 @@
     },
     {
       "id": "38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
       "source": "The Hacker News",
@@ -72,7 +279,7 @@
       "id": "25cd586db4c24d284fe037c84aa08dfa8c4784c5c8e43c028679e70458b12dac",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybers",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry ",
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-28T16:27:40+00:00"
@@ -247,213 +454,6 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-28T03:49:24+00:00"
-    },
-    {
-      "id": "a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-28T03:04:29+00:00"
-    },
-    {
-      "id": "38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-27T16:40:59+00:00"
-    },
-    {
-      "id": "f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-27T15:37:46+00:00"
-    },
-    {
-      "id": "d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-26T16:49:38+00:00"
-    },
-    {
-      "id": "a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-26T15:32:34+00:00"
-    },
-    {
-      "id": "e2f7fc1710f01712751d2938f3dc3c78d1e1fd9ed4c7f8d73c609602b0829121",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-26T08:47:44+00:00"
-    },
-    {
-      "id": "ae7e46dbea821d3fb7302c592acd7eec5ccda7eaff5b10685ed11059e1db61b0",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-26T06:46:11+00:00"
-    },
-    {
-      "id": "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-25T18:28:52+00:00"
-    },
-    {
-      "id": "29356c40f4d45a359bb0c119b54725a566914082d1b249efa94a4749358fdcca",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-25T17:19:21+00:00"
-    },
-    {
-      "id": "6db379bbc81eb79d467da42aced22624be66a50d4d77dea66233ccd6c5bc77d2",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-25T15:53:47+00:00"
-    },
-    {
-      "id": "e20a35b45bf7aaf4769a86a0edd719cfd97902e39de245b571d9338b8a7e094d",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-25T15:21:32+00:00"
-    },
-    {
-      "id": "e7d252bd939d6b55de23f58b8b3a772fb75ea04acf593853330750ad6a76d870",
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-25T12:33:46+00:00"
-    },
-    {
-      "id": "1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-25T10:01:01+00:00"
-    },
-    {
-      "id": "b53c2986a4bf29d6e1f30831fc63e8202e3c093b0f56c572867af9afdf5c54e3",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-25T09:15:38+00:00"
-    },
-    {
-      "id": "959925edd58a103761fdf212817470293ff52b9d13098b646b9cb07ab7e4f353",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-25T06:53:34+00:00"
-    },
-    {
-      "id": "7817774d5d0affaa92c82d3712a9b3c0071d05e5b617424c9ccf873138212b55",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-25T06:09:38+00:00"
-    },
-    {
-      "id": "b9ca2ca4fb5a1a14954c28eac44a17c1bc8e00293cc495bd7218efbb8f3c94c8",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
-      "source": "The Hacker News",
-      "category": "malware",
-      "date": "2026-12-25T05:46:28+00:00"
-    },
-    {
-      "id": "58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-24T20:35:45+00:00"
-    },
-    {
-      "id": "d99f24c7d7d13030b48c91392be88056b0d1d0b5c18955c7d220c7d536bd6306",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-24T16:02:30+00:00"
-    },
-    {
-      "id": "08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
-      "source": "The Hacker News",
-      "category": "threat",
-      "date": "2026-12-24T14:06:20+00:00"
-    },
-    {
-      "id": "a71864a518900ff6a13f86117dd674edd12605e6acbbd8f6cf5eebcade2e6821",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-24T14:00:43+00:00"
-    },
-    {
-      "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-24T13:02:50+00:00"
-    },
-    {
-      "id": "06498c5f43186a01bb8844a9f2dde11720801d986470b887d6dd6afb72b98b48",
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-24T12:34:14+00:00"
     }
   ]
 }
