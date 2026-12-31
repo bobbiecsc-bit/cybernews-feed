@@ -1,10 +1,82 @@
 {
-  "updated": "2026-12-31T13:51:27.879455+00:00",
+  "updated": "2026-12-31T23:06:56.248232+00:00",
   "page": 3,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "bebef230bc11398a91a590df741f9c8c14879ed6ba7304312ff71aef87af0352",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-28T05:41:08+00:00"
+    },
+    {
+      "id": "c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-28T04:34:56+00:00"
+    },
+    {
+      "id": "7554ecbe47e372d1516c610cdbfb08a7076ab168f093c008027abe195b52a444",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alon",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-28T04:16:20+00:00"
+    },
+    {
+      "id": "6b6899539012a11970f6d81c177291e577782929bc0b6207f05af69f700aa7ad",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-28T03:49:24+00:00"
+    },
+    {
+      "id": "a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-28T03:04:29+00:00"
+    },
+    {
+      "id": "38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-27T16:40:59+00:00"
+    },
+    {
+      "id": "f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-27T15:37:46+00:00"
+    },
+    {
+      "id": "d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-26T16:49:38+00:00"
+    },
     {
       "id": "a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -382,78 +454,6 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-23T12:56:04+00:00"
-    },
-    {
-      "id": "48b1fa654dd59d510b0d936d885a2952e5d25ca23c08d139cfc34713ed201a52",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces an",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-23T12:16:48+00:00"
-    },
-    {
-      "id": "d8c3119d64c6f2b4ee36d6f7605ecca093d751cd2c26792f2727093d39a5374a",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which ",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-23T12:09:21+00:00"
-    },
-    {
-      "id": "c231f62fa3408ae2ca4c23ec67ac74c0afa2995c16574a15a6d2180e157a16e9",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nb",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "id": "752dfec4380291bd831adf0e7849c54c52965323473fdaa267cbb7b077680b1b",
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-23T11:49:58+00:00"
-    },
-    {
-      "id": "54049e9b12cae2ee9878722dbe86528e6670c6780c0e83de290da164f4237a35",
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news ",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-23T11:41:17+00:00"
-    },
-    {
-      "id": "0abda17ccc7f50053c94541d7a2ccc37df143216503b90e09a28725f9b4b62be",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-23T10:40:05+00:00"
-    },
-    {
-      "id": "06bbdc7dd2993926fffb8229580e91519e8f4cc634665ac5a58d8a749d14f52d",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credent",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-23T10:00:46+00:00"
-    },
-    {
-      "id": "3380de9b3fc1eca463c90f7747c82bd586fa1a16a9b65c5a268e7e42e14cb212",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "source": "Bleeping Computer",
-      "category": "vulnerability",
-      "date": "2026-12-23T09:34:17+00:00"
     }
   ]
 }

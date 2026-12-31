@@ -1,10 +1,82 @@
 {
-  "updated": "2026-12-31T13:51:27.879455+00:00",
+  "updated": "2026-12-31T23:06:56.248232+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "809908d1d23c763bd0ec19aa9d849a61ff1f1a230590a1c9f6697d74003f83d2",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T16:07:53+00:00"
+    },
+    {
+      "id": "bcc0bd04d583f1615415b2b1f2a1c48299297a56f1abae2d96189b6f63457954",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+      "source": "The Record",
+      "category": "vulnerability",
+      "date": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "id": "61e898a4bad8cab8ca994124675fb75299b753b1e6140f8818e1bbd82409db75",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "source": "Bleeping Computer",
+      "category": "breach",
+      "date": "2026-12-29T15:00:16+00:00"
+    },
+    {
+      "id": "a867c9b175e644752ba5b7b3e3dd9ff42f7dbb9e5002a88cad351c59f3c3e10b",
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-29T13:30:00+00:00"
+    },
+    {
+      "id": "6728a53f02e685c1473d95b908d751ba288b465ba29f9df51ef010641e1340f1",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private net",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-29T13:27:00+00:00"
+    },
+    {
+      "id": "06bb7bd258ce1dc38d43a2fec2a82d70c23b47caef531486d51ebc7954e1de99",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-29T13:00:19+00:00"
+    },
+    {
+      "id": "de7af41a0586752a55a125cfb780c9511ff09cb73c6377cdbc334fdcab89687d",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T12:46:39+00:00"
+    },
+    {
+      "id": "9b064897a592f374c49f1878d7cb99694bccb7b47bd0d63190fe7b4586912cdc",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-29T12:31:15+00:00"
+    },
     {
       "id": "384c237ec4143596b020ac8913dd58f754919522f612684dd5a2a486f79b0d13",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -382,78 +454,6 @@
       "source": "The Hacker News",
       "category": "vulnerability",
       "date": "2026-12-28T05:46:55+00:00"
-    },
-    {
-      "id": "bebef230bc11398a91a590df741f9c8c14879ed6ba7304312ff71aef87af0352",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-28T05:41:08+00:00"
-    },
-    {
-      "id": "c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
-      "source": "The Hacker News",
-      "category": "breach",
-      "date": "2026-12-28T04:34:56+00:00"
-    },
-    {
-      "id": "7554ecbe47e372d1516c610cdbfb08a7076ab168f093c008027abe195b52a444",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alon",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-28T04:16:20+00:00"
-    },
-    {
-      "id": "6b6899539012a11970f6d81c177291e577782929bc0b6207f05af69f700aa7ad",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-28T03:49:24+00:00"
-    },
-    {
-      "id": "a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-28T03:04:29+00:00"
-    },
-    {
-      "id": "38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-27T16:40:59+00:00"
-    },
-    {
-      "id": "f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "source": "Bleeping Computer",
-      "category": "breach",
-      "date": "2026-12-27T15:37:46+00:00"
-    },
-    {
-      "id": "d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "Bleeping Computer",
-      "category": "threat",
-      "date": "2026-12-26T16:49:38+00:00"
     }
   ]
 }
