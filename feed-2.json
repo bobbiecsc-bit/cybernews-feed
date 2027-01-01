@@ -1,10 +1,64 @@
 {
-  "updated": "2027-01-01T05:15:23.300910+00:00",
+  "updated": "2027-01-01T14:28:04.360801+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "6d4f63d751ec103b34efa18a8d288213c248f11c45837122deea13a9b43cc520",
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+      "source": "The Record",
+      "category": "threat",
+      "date": "2026-12-29T21:19:00+00:00"
+    },
+    {
+      "id": "4366badecf792280f1365e62063acba13fb74351a6b8b5adee54a492a2844ce7",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-29T20:36:45+00:00"
+    },
+    {
+      "id": "eaf74871c5d0baa0cae30746b0b400a718c199e31d7422a58ee1235c3eaaafdd",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "source": "Bleeping Computer",
+      "category": "vulnerability",
+      "date": "2026-12-29T19:17:32+00:00"
+    },
+    {
+      "id": "d0e5f2f469aa8f31f3d193d292d0df42367ee97d1583678bf3ff49e7102dd7e0",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+      "source": "Security Week",
+      "category": "breach",
+      "date": "2026-12-29T17:58:28+00:00"
+    },
+    {
+      "id": "656fb6683595766da420e32d6e2f281a9de90c35b09791aa01dbbcc2d5482be3",
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+      "source": "The Record",
+      "category": "breach",
+      "date": "2026-12-29T16:45:00+00:00"
+    },
+    {
+      "id": "20719502430677a89b8d22eac68bc42538a0c6c40be7049da75aa2637e6dbfcb",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "source": "Bleeping Computer",
+      "category": "threat",
+      "date": "2026-12-29T16:32:43+00:00"
+    },
     {
       "id": "c31ad91e91a569819124a5016afbe59115b5be8fbe61f5bfba182d4c3e72c250",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -400,60 +454,6 @@
       "source": "Security Week",
       "category": "breach",
       "date": "2026-12-28T12:15:22+00:00"
-    },
-    {
-      "id": "61b03a4e4628025f5f00e2fa79cdfb7d1577e53f447c41bc0f36757b4d5749df",
-      "title": "Backdoor in Debian Linux",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but pre",
-      "source": "Schneier on Security",
-      "category": "threat",
-      "date": "2026-12-28T12:03:41+00:00"
-    },
-    {
-      "id": "253932536ab08d3385e1462df6961385eb57dbeb7286e22341e67a094bdea633",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path",
-      "source": "CISA Alerts",
-      "category": "vulnerability",
-      "date": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "id": "73e66aae06c62e982c13e6974221f5324470d5c9b694a76bd56620e1e37791ad",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "threat",
-      "date": "2026-12-28T09:57:23+00:00"
-    },
-    {
-      "id": "0dc8260047bdcaaf147747259ee7b15cfc5682ebab065d613b78d154b0bfd258",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-28T09:04:53+00:00"
-    },
-    {
-      "id": "0d1ca240e1823c28675622af47b77a04b9bd125342ecdbaac0d96e583bd1284a",
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "breach",
-      "date": "2026-12-28T07:50:08+00:00"
-    },
-    {
-      "id": "86cb7f16f70a45805aec7ac43a067869d4f9adfaaa365f341962e23199ea68fa",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
-      "source": "Security Week",
-      "category": "vulnerability",
-      "date": "2026-12-28T07:27:09+00:00"
     }
   ]
 }
