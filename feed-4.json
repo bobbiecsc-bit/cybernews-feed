@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-31T23:06:56.248232+00:00",
+  "updated": "2027-01-01T05:15:23.300910+00:00",
   "page": 4,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c15c7b0015660e5af9674b470f2a40d969b3964d92ec0d353c39735c13327189",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
+      "source": "The Hacker News",
+      "category": "vulnerability",
+      "date": "2026-12-23T12:56:04+00:00"
+    },
     {
       "id": "48b1fa654dd59d510b0d936d885a2952e5d25ca23c08d139cfc34713ed201a52",
       "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -445,15 +454,6 @@
       "source": "The Hacker News",
       "category": "threat",
       "date": "2026-12-21T17:56:57+00:00"
-    },
-    {
-      "id": "736612ecf12ed00d11d71655b8d1e41ba77a0bfa94a7406a5a29a1187a2796c3",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-      "source": "The Record",
-      "category": "threat",
-      "date": "2026-12-21T16:15:00+00:00"
     }
   ]
 }

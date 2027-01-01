@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-31T23:06:56.248232+00:00",
+  "updated": "2027-01-01T05:15:23.300910+00:00",
   "page": 2,
   "total_pages": 5,
   "total_articles": 250,
   "page_size": 50,
   "articles": [
+    {
+      "id": "c31ad91e91a569819124a5016afbe59115b5be8fbe61f5bfba182d4c3e72c250",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ",
+      "source": "The Hacker News",
+      "category": "breach",
+      "date": "2026-12-29T16:11:48+00:00"
+    },
     {
       "id": "809908d1d23c763bd0ec19aa9d849a61ff1f1a230590a1c9f6697d74003f83d2",
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
@@ -445,15 +454,6 @@
       "source": "Security Week",
       "category": "vulnerability",
       "date": "2026-12-28T07:27:09+00:00"
-    },
-    {
-      "id": "fe5e5d7699d51489a637dade5c2e1eea8803a5da7fb7b01dda44a88100a46601",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th",
-      "source": "The Hacker News",
-      "category": "vulnerability",
-      "date": "2026-12-28T05:46:55+00:00"
     }
   ]
 }
